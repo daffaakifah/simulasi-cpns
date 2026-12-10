@@ -1,0 +1,2200 @@
+{
+ "id": "skd-4-skb-4",
+ "title": "SKD Paket 4 + SKB Paket 4",
+ "description": "Isu terkini (wapres, MBG, KDMP), TIU dan SKB HOTS.",
+ "tags": [
+  "SKD",
+  "SKB"
+ ],
+ "sections": [
+  {
+   "id": "tkp",
+   "label": "TKP",
+   "budgetSec": 2100,
+   "pass": 166,
+   "target": 195,
+   "max": 225,
+   "tip": "Cari pola jawaban poin 5: tindakan proaktif, sesuai aturan, dan melibatkan pihak yang tepat.",
+   "items": [
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anda statistisi di BPS. Dalam rapat internal, seorang rekan mengatakan hasil survei yang Anda olah 'akan dipakai membela program MBG', sementara rekan lain berkata data itu seharusnya 'menunjukkan program ini gagal'. Anda tahu data hanya menunjukkan indikator gizi dan kehadiran sekolah, dan belum cukup untuk menilai keberhasilan program secara keseluruhan. Atasan meminta pendapat Anda.",
+     "opts": [
+      "Mengikuti pendapat yang paling banyak didukung rekan agar rapat cepat selesai.",
+      "Menyampaikan bahwa data itu sudah jelas mendukung salah satu pihak tanpa menjelaskan batasannya.",
+      "Meminta rapat tidak membahas penafsiran dan meminta data diserahkan begitu saja.",
+      "Menyarankan agar hasil olahan ditahan sampai ada arahan resmi tentang narasi yang akan dipakai.",
+      "Menyampaikan bahwa data hanya menjawab indikator yang diukur, menjelaskan batasan metodologi, dan menyerahkan penafsiran kebijakan kepada pengguna data."
+     ],
+     "pts": "41325",
+     "exp": "Statistisi menjaga independensi dan transparansi metodologi. Skor 5 menegaskan batas data dan tidak ikut menafsirkan kebijakan; menahan data (4) memberi risiko keterlambatan; mengikuti mayoritas (3) dan memihak (2) bermasalah."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Seorang kerabat dekat Anda mengelola dapur penyedia MBG di daerah yang sedang menjadi objek survei Anda. Ia bertanya apakah wilayahnya akan dicacah sebentar lagi dan menawarkan makan siang gratis untuk tim. Anda tahu sampel survei bersifat rahasia sampai pelaksanaan.",
+     "opts": [
+      "Menolak membocorkan sampel, menolak makanan tersebut, dan melaporkan potensi benturan kepentingan kepada atasan.",
+      "Menjawab bahwa itu rahasia lalu diam-diam menerima makanan untuk tim.",
+      "Memberi tahu sampel agar ia siap mendampingi petugas.",
+      "Menolak membocorkan sampel tetapi menerima makanan karena hubungan kekerabatan.",
+      "Memberi tahu secara umum 'wilayahnya mungkin masuk' tetapi menolak makanan."
+     ],
+     "pts": "54123",
+     "exp": "Kerahasiaan sampel dan gratifikasi adalah aturan integritas. Melapor (5) adalah langkah terkuat; hanya menolak membocorkan (4) tetap menerima gratifikasi."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Di loket pelayanan statistik, seorang pengguna menuntut data konsumsi MBG per sekolah dan menyebut 'data itu pasti disembunyikan pemerintah'. Data per sekolah tidak termasuk produk statistik BPS dan datanya ada pada instansi lain. Nada bicaranya meninggi dan antrean memanjang.",
+     "opts": [
+      "Menyarankan pengguna mencari datanya sendiri di media sosial.",
+      "Menenangkan dengan sopan, menjelaskan cakupan data BPS, dan mengarahkan ke instansi pemilik data beserta saluran resminya.",
+      "Meminta petugas keamanan mendampingi pengguna keluar dari loket.",
+      "Menjelaskan singkat bahwa data itu bukan milik BPS lalu melayani antrean berikutnya.",
+      "Meminta pengguna mengajukan permintaan tertulis tanpa penjelasan tambahan."
+     ],
+     "pts": "15423",
+     "exp": "Pelayanan publik memerlukan empati dan informasi akurat. Skor 5 memberi arah jelas; skor 4 benar tetapi kurang membantu."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Seorang rekan mengunggah tangkapan layar dashboard internal DTSEN yang berisi sebagian data rumah tangga ke grup obrolan keluarga untuk 'membuktikan' bahwa bantuan sosial tepat sasaran. Nama kepala rumah tangga terlihat jelas. Anda melihat unggahan itu.",
+     "opts": [
+      "Menyimpan tangkapan layar itu sebagai bukti untuk jaga-jaga.",
+      "Membiarkan karena sudah beredar di grup tertutup.",
+      "Meminta rekan menghapus unggahan segera, melaporkan ke atasan atau pengelola data untuk penanganan insiden, dan mengingatkan aturan perlindungan data.",
+      "Membagikan ulang untuk membantah komentar yang menuduh data bansos salah.",
+      "Menghubungi rekan secara pribadi dan meminta menghapusnya tanpa melapor."
+     ],
+     "pts": "31542",
+     "exp": "Kebocoran data pribadi harus ditangani lewat jalur insiden. Skor 5 mencakup penghapusan, pelaporan, dan edukasi."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Dalam koordinasi SE2026 dengan pemerintah desa, kepala desa menyebut petugas BPS hanya menambah pekerjaan karena aparat desa sedang sibuk menyiapkan Koperasi Desa Merah Putih. Tim Anda membutuhkan dukungan data usaha di desa tersebut. Jadwal pencacahan sudah ditetapkan.",
+     "opts": [
+      "Memberi kesan bahwa program koperasi bukan prioritas dibanding sensus.",
+      "Mencacah sendiri tanpa melibatkan aparat desa.",
+      "Mengubah jadwal pencacahan sepenuhnya mengikuti keinginan desa walau mengganggu target.",
+      "Mengajukan surat resmi dari kantor agar desa wajib membantu tanpa dialog lagi.",
+      "Menghargai kesibukan desa, menjelaskan manfaat SE2026 bagi perencanaan desa, lalu menyepakati jadwal dan bentuk dukungan yang paling ringan bagi aparat desa."
+     ],
+     "pts": "31425",
+     "exp": "Kolaborasi dengan pemerintah desa perlu saling menghargai. Skor 5 menyeimbangkan kepentingan keduanya."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Dalam sebuah grup alumni, ada ajakan untuk 'menurunkan pemerintah' yang disebarkan lewat video bernada kebencian terhadap kelompok tertentu karena isu pengisian kursi wakil presiden. Beberapa anggota ikut membagikan. Anda adalah ASN yang ada di grup itu.",
+     "opts": [
+      "Menyebarkan video ke grup lain sebagai peringatan.",
+      "Diam saja karena tidak ikut menyebarkan.",
+      "Membalas dengan hinaan terhadap pengirim.",
+      "Menyetujui isi video agar tidak dikucilkan.",
+      "Tidak ikut membagikan, mengingatkan bahwa perbedaan pendapat disalurkan secara konstitusional dan tanpa kebencian, lalu keluar dari grup bila ajakan berlanjut."
+     ],
+     "pts": "12345",
+     "exp": "ASN wajib menjaga netralitas dan menolak ujaran kebencian. Skor 5 menunjukkan sikap aktif tanpa memperkeruh keadaan."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Anda bertugas mencacah usaha SE2026 di desa yang sebagian warganya menolak Koperasi Desa Merah Putih karena trauma kegagalan koperasi sebelumnya. Seorang pemilik warung menolak didata dengan alasan 'ujung-ujungnya buat pajak atau koperasi'. Anda perlu data usahanya.",
+     "opts": [
+      "Melewati warung itu dan mencatat 'tidak ada usaha'.",
+      "Menyebutkan bahwa menolak didata adalah pelanggaran hukum dan dapat dikenai sanksi.",
+      "Meminta bantuan kepala desa agar memaksa pemilik warung.",
+      "Menyalahkan warga sebagai kurang paham.",
+      "Mendengarkan kekhawatirannya, menjelaskan bahwa data sensus dijamin kerahasiaannya dan tidak untuk pajak, lalu meminta kesediaan dengan sopan."
+     ],
+     "pts": "32145",
+     "exp": "Pendekatan sosial budaya membangun kepercayaan. Menyebut sanksi (4) benar secara hukum tetapi kurang persuasif."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Anda ingin memakai AI generatif publik untuk merangkum catatan wawancara responden SE2026 yang berisi nama dan alamat usaha supaya laporan lebih cepat selesai. Batas waktu laporan tinggal dua jam dan atasan menunggu.",
+     "opts": [
+      "Meminta rekan memakai AI dan menggunakan hasilnya tanpa tahu isi masukan.",
+      "Tidak memasukkan data identitas ke layanan publik, menganonimkan atau merangkum manual, dan meminta atasan memperpanjang waktu bila perlu.",
+      "Memakai AI hanya untuk catatan tanpa nama, tetapi alamat usaha tetap dimasukkan.",
+      "Memasukkan semua catatan dengan alasan dokumennya tidak rahasia negara.",
+      "Menyelesaikan laporan sekenanya agar tepat waktu."
+     ],
+     "pts": "45231",
+     "exp": "Data responden dilindungi. Skor 5 menjaga kerahasiaan dan tetap profesional."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anda diminta atasan menyiapkan tabel perbandingan realisasi MBG dan belanja pendidikan dari sumber resmi. Saat memeriksa, Anda menemukan dua sumber dengan angka berbeda tanpa catatan metodologi. Tenggat tinggal satu hari.",
+     "opts": [
+      "Menunda tabel sampai kedua sumber sama.",
+      "Memilih angka yang lebih besar karena dianggap lebih lengkap.",
+      "Mencantumkan kedua angka dengan sumber, memberi catatan perbedaan, dan mengonfirmasi ke pemilik data sebelum finalisasi.",
+      "Menghapus angka yang berbeda agar tabel tampak rapi.",
+      "Memilih angka yang cocok dengan narasi atasan."
+     ],
+     "pts": "12543",
+     "exp": "Transparansi dan konfirmasi sumber adalah inti kerja statistisi."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Seorang pejabat dari instansi mitra meminta Anda menghaluskan angka kemiskinan suatu daerah agar tidak dikaitkan dengan kritik terhadap program bantuan. Ia menjanjikan dukungan anggaran kegiatan BPS di daerah tersebut.",
+     "opts": [
+      "Menyetujui demi dukungan anggaran.",
+      "Menyajikan angka dalam pembulatan yang paling menguntungkan.",
+      "Menolak mengubah angka tetapi tidak melaporkan.",
+      "Menolak mengubah angka, menjelaskan bahwa angka disusun dengan metodologi baku, dan melaporkan permintaan itu kepada atasan.",
+      "Menawarkan menunda publikasi angka itu."
+     ],
+     "pts": "14253",
+     "exp": "Independensi data adalah prinsip utama statistik resmi."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Seorang warga datang ke kantor BPS menanyakan mengapa namanya tidak masuk DTSEN dan menuduh BPS menghilangkan haknya. Anda tahu proses verifikasi dan pemeringkatan ada pada mekanisme bersama beberapa lembaga. Warga tampak cemas dan kesal.",
+     "opts": [
+      "Menyampaikan bahwa data DTSEN pasti benar sehingga warga harus menerima.",
+      "Menjelaskan bahwa BPS tidak berwenang dan menyuruh warga bertanya ke tempat lain.",
+      "Menyarankan warga memakai calo agar datanya dipercepat.",
+      "Mendengarkan, menjelaskan alur DTSEN secara sederhana, memeriksa status bila berwenang, dan mengarahkan ke kanal sanggah resmi di dinas sosial setempat.",
+      "Meminta warga datang kembali dengan kartu keluarga tanpa penjelasan."
+     ],
+     "pts": "34152",
+     "exp": "Pelayanan yang baik memberi kejelasan dan arah. Skor 4 memberi informasi tetapi kurang empati dan arahan."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Tim lintas instansi menyusun evaluasi data MBG. Rekan dari instansi lain menolak berbagi metadata dengan alasan 'itu urusan internal'. Anda ditugaskan memastikan data bisa dibandingkan.",
+     "opts": [
+      "Memakai data seadanya dari publikasi mereka tanpa metadata.",
+      "Menunggu sampai instansi tersebut bersedia dengan sendirinya.",
+      "Menjelaskan manfaat standar metadata bagi kedua pihak, mengacu pada prinsip Satu Data Indonesia, dan menawarkan kesepakatan berbagi pakai yang jelas.",
+      "Menarik diri dari tim evaluasi.",
+      "Meminta pimpinan BPS mengirim surat teguran tanpa pendekatan awal."
+     ],
+     "pts": "42513",
+     "exp": "Jejaring kerja bertumpu pada pendekatan persuasif dan acuan aturan."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Seorang rekan kerja membagikan meme yang mengejek tokoh yang menolak program pemerintah dengan nada merendahkan agama tokoh itu. Beberapa rekan tertawa. Anda tidak nyaman.",
+     "opts": [
+      "Membalas dengan meme yang mengejek pihak lawan.",
+      "Menegur keras di depan semua rekan.",
+      "Ikut diam karena suasana sedang cair.",
+      "Melaporkan ke media sosial agar rekan mendapat malu.",
+      "Mengingatkan rekan secara pribadi bahwa mengejek agama atau pribadi tidak pantas dan bertentangan dengan kode etik ASN, lalu menyarankan menghapus meme."
+     ],
+     "pts": "13245",
+     "exp": "Teguran persuasif dan privat sesuai etika ASN."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Tim Anda mendata usaha di daerah yang mayoritas warganya berbeda keyakinan dengan Anda. Saat waktu ibadah mereka, pemilik usaha meminta Anda kembali nanti. Target hari itu belum tercapai dan rekan mengeluh.",
+     "opts": [
+      "Mengisi kuesioner dengan perkiraan sendiri agar target tercapai.",
+      "Menunggu sampai ibadah selesai tanpa mengatur ulang rute.",
+      "Menghormati permintaan itu, mengatur ulang rute kunjungan, dan mengomunikasikan hambatan ke koordinator untuk penyesuaian target.",
+      "Mengganti responden dengan usaha yang mudah ditemui.",
+      "Mengatakan bahwa kerja lebih penting daripada ibadah."
+     ],
+     "pts": "32541",
+     "exp": "Menghormati kebhinekaan tanpa mengorbankan mutu data."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Aplikasi pencacahan SE2026 sering gagal sinkron di wilayah sulit sinyal. Beberapa rekan menyimpan data di ponsel pribadi dan mengirim lewat aplikasi pesan agar cepat. Anda mengetahuinya.",
+     "opts": [
+      "Mencatat di kertas dan memasukkan nanti tanpa melapor.",
+      "Menghentikan pencacahan sampai sinyal membaik.",
+      "Mengingatkan bahwa data harus dikirim lewat sistem resmi, melaporkan kendala sinkronisasi ke koordinator, dan mencari solusi seperti sinkron saat ada sinyal.",
+      "Ikut mengirim lewat aplikasi pesan karena mendesak.",
+      "Membiarkan karena semua demi menyelesaikan pekerjaan."
+     ],
+     "pts": "13524",
+     "exp": "Keamanan data dan jalur resmi adalah prioritas."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anda diundang menjadi narasumber diskusi publik yang membahas 'apakah MBG menguntungkan rakyat'. Moderator meminta pendapat pribadi Anda. Anda memahami data BPS yang relevan tetapi belum ada izin tampil.",
+     "opts": [
+      "Menerima undangan dan menyampaikan opini pribadi sebagai warga negara.",
+      "Menunjuk rekan lain tanpa konfirmasi.",
+      "Menolak hadir tanpa alasan.",
+      "Meminta izin atasan terlebih dahulu, lalu menyajikan data BPS yang relevan dan menghindari opini pribadi tentang kebijakan.",
+      "Hadir tanpa izin dan hanya membahas data."
+     ],
+     "pts": "21453",
+     "exp": "ASN perlu izin dan menjaga netralitas saat menjadi narasumber."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anggaran kegiatan BPS di kantor Anda dipangkas karena efisiensi anggaran, padahal target pencacahan SE2026 tidak berubah. Rekan-rekan mengeluh dan sebagian ingin mengurangi kunjungan ulang ke responden. Anda menjadi ketua tim lapangan.",
+     "opts": [
+      "Meminta rekan memakai uang pribadi untuk menutup biaya.",
+      "Memetakan ulang prioritas, mengusulkan efisiensi yang tidak mengurangi mutu seperti pengaturan rute, dan melaporkan risiko target kepada atasan dengan data.",
+      "Mengabaikan pemangkasan dan bekerja seperti biasa.",
+      "Menyampaikan ke atasan bahwa target mustahil tanpa tawaran solusi.",
+      "Mengurangi kunjungan ulang sesuai keinginan rekan agar biaya turun."
+     ],
+     "pts": "45132",
+     "exp": "Efisiensi dikelola dengan solusi dan transparansi, bukan mengorbankan mutu."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Anda menemukan bahwa petugas mitra melaporkan pencacahan usaha yang ternyata fiktif agar target harian tercapai. Ia memohon Anda tidak melapor karena sedang membutuhkan penghasilan tambahan.",
+     "opts": [
+      "Menjelaskan konsekuensi, meminta data diperbaiki lewat pencacahan ulang, dan melaporkan temuan kepada koordinator sesuai prosedur.",
+      "Membiarkan demi rasa kasihan.",
+      "Meminta petugas itu memperbaiki sendiri tanpa melapor.",
+      "Menghapus data fiktif secara diam-diam.",
+      "Mengumumkan kesalahannya di grup tim."
+     ],
+     "pts": "53241",
+     "exp": "Integritas data didahulukan, dengan tetap menghormati martabat petugas."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Pelaku usaha kecil mengeluh bahwa pencacah SE2026 datang berulang kali dan mengganggu jam dagang. Ia mengancam menolak jika datang lagi. Menurut jadwal, kunjungan Anda berikutnya adalah pencocokan data.",
+     "opts": [
+      "Mengirim rekan lain tanpa informasi.",
+      "Meminta maaf, menawarkan waktu kunjungan yang tidak mengganggu, dan menjelaskan pentingnya data yang tersisa dengan ringkas.",
+      "Mencantumkan bahwa responden menolak untuk menutup kasus.",
+      "Menegaskan bahwa ia wajib melayani petugas.",
+      "Tetap datang sesuai jadwal tanpa menghubunginya lebih dulu."
+     ],
+     "pts": "35412",
+     "exp": "Pelayanan yang peduli waktu responden menjaga kerja sama."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Beredar video buatan AI yang meniru pejabat BPS menyatakan bahwa data kemiskinan dimanipulasi. Video itu viral dan banyak yang percaya. Atasan meminta masukan dari Anda, humas muda di kantor.",
+     "opts": [
+      "Menghapus semua komentar di akun resmi.",
+      "Menghubungi pembuat video dengan ancaman hukum secara langsung.",
+      "Membalas video itu di akun pribadi dengan emosi.",
+      "Membiarkan sampai redup sendiri.",
+      "Mengusulkan klarifikasi resmi dengan bukti, melaporkan konten ke platform dan unit TI, serta mengedukasi publik tentang tanda konten palsu tanpa menyerang pihak tertentu."
+     ],
+     "pts": "14235",
+     "exp": "Tanggapi hoaks lewat jalur resmi dan berbasis bukti."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Dalam rapat koordinasi KDMP, wakil kementerian meminta BPS menyediakan data potensi desa secepatnya, padahal data baru selesai divalidasi dua minggu lagi. Atasan meminta Anda menyampaikan jawaban.",
+     "opts": [
+      "Mengirim data mentah yang belum divalidasi agar cepat.",
+      "Meminta mereka menghubungi atasan Anda lagi.",
+      "Menolak memberi data apa pun sampai selesai.",
+      "Menjelaskan jadwal validasi, menawarkan data sementara dengan catatan keterbatasan, dan menyepakati tanggal pengiriman data final.",
+      "Menyampaikan data baru bisa diambil nanti tanpa tanggal pasti."
+     ],
+     "pts": "21354",
+     "exp": "Koordinasi menyeimbangkan kebutuhan mitra dan mutu data."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Seorang calon mitra statistik terang-terangan menyatakan bahwa ia tidak mau bekerja dengan 'orang dari kelompok tertentu' di timnya. Anda koordinator seleksi.",
+     "opts": [
+      "Menyuruhnya mundur tanpa penjelasan.",
+      "Menyetujui agar ia tetap bergabung.",
+      "Menjelaskan bahwa seleksi dan penugasan dilakukan tanpa diskriminasi, serta menolak syarat tersebut bila tidak diubah.",
+      "Mengusulkan tim dibagi berdasarkan kelompok.",
+      "Meneruskan penugasan sambil menutupi syaratnya."
+     ],
+     "pts": "32514",
+     "exp": "Kebhinekaan dan nondiskriminasi dijaga tegas."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Di desa adat tertentu, pencacahan usaha memerlukan izin pemuka adat. Tim Anda dikejar target dan sebagian rekan berpendapat izin itu 'formalitas'. Pemuka adat belum bisa ditemui hari ini.",
+     "opts": [
+      "Menyerahkan tugas ke aparat desa agar mencatat sendiri.",
+      "Mencacah diam-diam di pinggir desa.",
+      "Menunda pencacahan di wilayah adat sampai izin diperoleh, menjelaskan kepada koordinator, dan mengatur ulang rute ke wilayah lain.",
+      "Mencatat usaha dari perkiraan saja.",
+      "Tetap mencacah dan meminta izin sesudahnya."
+     ],
+     "pts": "14532",
+     "exp": "Menghormati adat dan etika lapangan."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Anda menerima pesan yang tampak dari pimpinan, meminta Anda mengirimkan berkas SE2026 yang berisi daftar usaha ke tautan tertentu 'untuk verifikasi mendadak'. Tautannya tidak berakhiran domain resmi.",
+     "opts": [
+      "Meneruskan pesan ke grup tim supaya semua waspada tanpa melapor.",
+      "Mengirim berkas sebagian saja.",
+      "Membuka tautan hanya untuk melihat isi.",
+      "Tidak membuka tautan, mengonfirmasi ke pimpinan lewat jalur resmi, dan melaporkan pesan mencurigakan ke tim keamanan informasi.",
+      "Mengirim berkas karena atas nama pimpinan."
+     ],
+     "pts": "32451",
+     "exp": "Waspada rekayasa sosial dan laporkan insiden."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anda menyadari ada kesalahan hitung pada tabel yang sudah dipublikasikan di situs BPS, tetapi belum ada yang menyadarinya. Memperbaikinya akan membuat tim terkesan lalai dan atasan baru saja memuji hasil kerja tim.",
+     "opts": [
+      "Menunggu ada yang menyadari.",
+      "Melaporkan tetapi menyalahkan rekan.",
+      "Memperbaiki diam-diam tanpa catatan.",
+      "Menambahkan catatan kecil di bawah tabel.",
+      "Segera melaporkan kesalahan ke atasan, mengusulkan koreksi terbuka dengan catatan perubahan, dan memperbaiki prosedur pengecekan."
+     ],
+     "pts": "41235",
+     "exp": "Koreksi terbuka menjaga kepercayaan."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Seorang anggota DPRD memberi Anda 'uang terima kasih' dalam amplop karena BPS daerah menerbitkan data yang membantu argumennya soal anggaran program. Ia berkata itu bukan suap melainkan apresiasi.",
+     "opts": [
+      "Menolak dengan sopan, mengembalikan amplop, dan melaporkan kejadian sesuai prosedur gratifikasi.",
+      "Menerima lalu menyumbangkan ke panti sosial.",
+      "Menolak secara halus tanpa melapor.",
+      "Menerima dan menyimpan karena tidak diminta.",
+      "Meminta rekan menerimanya agar tidak terkesan menolak."
+     ],
+     "pts": "52341",
+     "exp": "Gratifikasi wajib ditolak dan dilaporkan."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Seorang peneliti meminta data mikro dari survei yang berisi identitas rumah tangga untuk menilai dampak MBG. Peneliti itu berjanji hanya untuk riset. Prosedur data mikro BPS mensyaratkan anonimisasi dan perjanjian penggunaan.",
+     "opts": [
+      "Menolak sepenuhnya karena data bersifat rahasia.",
+      "Menjelaskan prosedur layanan data mikro, menyediakan data teranonimkan dengan perjanjian penggunaan, dan membantu mengisi permohonan.",
+      "Mengirim data lewat pesan pribadi.",
+      "Memberi data lengkap karena peneliti dipercaya.",
+      "Meminta peneliti menunggu tanpa memberi kepastian."
+     ],
+     "pts": "25341",
+     "exp": "Layanan data menyeimbangkan akses dan perlindungan privasi."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Dua rekan satu tim berbeda pendapat keras soal apakah program KDMP layak dikritik di forum publik. Suasana kerja jadi tegang dan pekerjaan terhambat. Anda sebagai rekan sejawat mengetahui keduanya.",
+     "opts": [
+      "Menyebarkan cerita itu ke rekan lain.",
+      "Membiarkan mereka menyelesaikan sendiri.",
+      "Melaporkan ke atasan sebelum bicara dengan keduanya.",
+      "Memihak salah satu agar urusan cepat selesai.",
+      "Mengajak keduanya fokus pada tugas, mengingatkan bahwa ASN menjaga netralitas, dan menyarankan perbedaan pandangan dibahas di luar jam kerja dengan santun."
+     ],
+     "pts": "13425",
+     "exp": "Menjaga hubungan kerja dan netralitas."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Anda melihat unggahan rekan di media sosial yang mengaitkan satu suku dengan kegagalan program MBG dan menyebut mereka 'tidak layak dilayani'. Rekan itu juga bertugas di loket pelayanan.",
+     "opts": [
+      "Mengabaikan karena itu akun pribadi.",
+      "Menyebarkan tangkapan layar ke publik.",
+      "Menyetujui unggahan agar tidak berselisih.",
+      "Menegur rekan secara pribadi, menjelaskan bahwa pelayanan harus adil, dan melaporkan ke atasan bila unggahan tidak diturunkan.",
+      "Membalas unggahan dengan hinaan."
+     ],
+     "pts": "24153",
+     "exp": "Ujaran diskriminatif tidak sejalan dengan etika pelayanan."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Responden lanjut usia di desa mengeluh sulit memahami pertanyaan pencacahan karena bahasa Indonesia terbatas dan hanya berbahasa daerah. Anda tidak fasih bahasa daerah itu dan waktu terbatas.",
+     "opts": [
+      "Meminta bantuan pendamping atau penerjemah setempat yang netral, menjelaskan pertanyaan dengan sederhana, dan memastikan jawaban tetap akurat.",
+      "Mengisi jawaban berdasarkan perkiraan.",
+      "Menandai responden sebagai menolak.",
+      "Meminta anak responden menjawab tanpa konfirmasi.",
+      "Menunda responden itu tanpa alasan."
+     ],
+     "pts": "52314",
+     "exp": "Pendekatan inklusif menjaga mutu data."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Pimpinan baru menerapkan target kerja yang menurut Anda dan beberapa rekan terlalu berat sehingga banyak yang lembur. Anda mulai merasa lelah dan kualitas kerja menurun. Beberapa rekan mulai mengeluh di media sosial.",
+     "opts": [
+      "Mencatat beban kerja dan dampaknya, menyampaikan masukan konstruktif ke atasan lewat jalur resmi, dan mengatur prioritas agar mutu terjaga.",
+      "Mengeluh di media sosial agar didengar.",
+      "Tetap lembur tanpa bicara.",
+      "Mengajukan pindah unit tanpa membicarakan.",
+      "Menurunkan mutu kerja sebagai protes."
+     ],
+     "pts": "52413",
+     "exp": "Menyampaikan keberatan lewat jalur resmi dan tetap profesional."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Anda diminta mengisi laporan kegiatan perjalanan dinas dengan tanggal yang tidak sesuai kenyataan karena atasan ingin sisa anggaran terserap sebelum akhir tahun. Menurutnya 'semua orang juga begitu'.",
+     "opts": [
+      "Menolak membuat laporan tidak benar, menjelaskan risikonya, dan menawarkan solusi penyerapan yang sah seperti revisi rencana.",
+      "Mengisi sesuai permintaan karena atasan yang menyuruh.",
+      "Meminta rekan mengisi laporan itu.",
+      "Meminta atasan memberi perintah tertulis lalu mengisi.",
+      "Mengisi dengan sedikit perubahan agar tidak mencolok."
+     ],
+     "pts": "52413",
+     "exp": "Pelaporan yang jujur tidak bisa dinegosiasikan."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Seorang jurnalis menghubungi Anda secara langsung meminta komentar tentang 'ketidakkonsistenan data MBG' dan menuntut jawaban dalam sepuluh menit. Anda bukan juru bicara resmi.",
+     "opts": [
+      "Memberikan komentar pribadi agar cepat selesai.",
+      "Mengirim data tanpa konteks.",
+      "Menolak menjawab dengan kasar.",
+      "Mengabaikan pesan.",
+      "Menjelaskan bahwa Anda bukan juru bicara, mengarahkan jurnalis ke humas BPS, dan menyampaikan permintaan itu ke atasan."
+     ],
+     "pts": "24315",
+     "exp": "Komunikasi publik melalui jalur resmi."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Anda diminta memberi pelatihan kepada petugas senior yang kurang terbiasa dengan aplikasi pencacahan elektronik. Beberapa petugas merasa digantikan teknologi dan menolak belajar.",
+     "opts": [
+      "Membiarkan mereka memakai kertas.",
+      "Menyerahkan pekerjaan mereka ke petugas muda.",
+      "Mendengarkan kekhawatiran mereka, memberi pelatihan bertahap dengan contoh praktis, dan menekankan bahwa teknologi mendukung bukan menggantikan.",
+      "Memaksa semua langsung memakai aplikasi.",
+      "Mengatakan bahwa yang tidak mau belajar bisa mundur."
+     ],
+     "pts": "34521",
+     "exp": "Pelatihan empatik mendorong adopsi teknologi."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Kepala dinas sosial setempat menyampaikan data DTSEN di wilayahnya tampak berbeda dari catatan mereka dan meminta BPS menjelaskan di rapat. Anda hadir mewakili kantor. Anda belum yakin akar selisihnya.",
+     "opts": [
+      "Menghindar dengan alasan belum ada instruksi.",
+      "Mengakui kesalahan tanpa memeriksa.",
+      "Menyalahkan dinas sosial.",
+      "Menjelaskan sumber dan metode DTSEN, mencatat perbedaan, lalu menyepakati verifikasi bersama dan jadwal tindak lanjut.",
+      "Menyatakan data BPS selalu benar."
+     ],
+     "pts": "43152",
+     "exp": "Kolaborasi berbasis verifikasi."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Dalam diskusi kantor tentang kursi wakil presiden yang kosong, seorang rekan berkata 'siapa pun yang tidak mendukung calon tertentu adalah musuh negara'. Ia mengajak semua menandatangani pernyataan dukungan.",
+     "opts": [
+      "Menolak menandatangani, menjelaskan bahwa ASN harus netral, dan menekankan perbedaan pilihan politik bukan permusuhan.",
+      "Melaporkan rekan ke media.",
+      "Menyindir rekan itu di grup.",
+      "Menandatangani agar tidak dikucilkan.",
+      "Diam dan menghindar."
+     ],
+     "pts": "51324",
+     "exp": "Netralitas ASN dan toleransi."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Anda mendata usaha di pasar tradisional. Pedagang perempuan mengaku tidak berani menjawab karena suaminya melarang berbicara dengan orang asing. Pedagang lain menyarankan Anda 'pakai suaminya saja'.",
+     "opts": [
+      "Meninggalkan pedagang itu.",
+      "Menghormati norma setempat, meminta izin suaminya sambil menjelaskan tujuan, dan meminta rekan perempuan mendampingi bila memungkinkan.",
+      "Mengisi data dari pengamatan saja.",
+      "Mengganti pedagang dengan yang lain.",
+      "Memaksa pedagang menjawab."
+     ],
+     "pts": "15432",
+     "exp": "Sensitivitas gender dan budaya."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Dalam diskusi tim, Anda menemukan bahwa metode estimasi yang dipakai untuk indikator tertentu kurang tepat. Senior Anda sangat dihormati dan metode itu sudah dipakai bertahun-tahun.",
+     "opts": [
+      "Menyampaikan kritik di forum luas.",
+      "Meminta atasan memarahi senior.",
+      "Diam karena sungkan.",
+      "Mengubah metode sendiri tanpa memberi tahu.",
+      "Menyiapkan bukti dan simulasi, mengajukan diskusi ilmiah dengan sopan, dan menerima keputusan tim setelah argumen dipertimbangkan."
+     ],
+     "pts": "41235",
+     "exp": "Kritik ilmiah yang santun."
+    },
+    {
+     "aspek": "Integritas",
+     "q": "Seorang rekan mengajak Anda memakai sisa dana kegiatan untuk makan bersama tim 'sekadar syukuran'. Ia mengatakan sisa itu tidak akan dicek.",
+     "opts": [
+      "Melapor tanpa bicara dulu.",
+      "Menyarankan mencatat sebagai biaya rapat.",
+      "Ikut serta karena semua setuju.",
+      "Menolak penggunaan dana di luar peruntukan, mengajak patungan pribadi, dan mengingatkan aturan keuangan.",
+      "Ikut tetapi tidak mengambil bagian."
+     ],
+     "pts": "41253",
+     "exp": "Dana publik hanya untuk peruntukannya."
+    },
+    {
+     "aspek": "Pelayanan Publik",
+     "q": "Warga penyandang disabilitas netra mengunjungi kantor untuk meminta layanan data. Loket belum memiliki fasilitas khusus dan antrean padat.",
+     "opts": [
+      "Menyuruh warga memakai layanan daring tanpa bantuan.",
+      "Menolak karena fasilitas belum ada.",
+      "Menyambut dengan ramah, mendampingi layanan, memberi alternatif akses seperti membacakan atau mengirim format yang dapat diakses, dan mencatat usulan perbaikan fasilitas.",
+      "Meminta warga datang bersama pendamping lain kali.",
+      "Mengutamakan antrean biasa."
+     ],
+     "pts": "13524",
+     "exp": "Pelayanan inklusif."
+    },
+    {
+     "aspek": "TIK",
+     "q": "Anda menemukan bahwa pengelola konten situs BPS daerah memuat data awal yang belum dirilis resmi karena kesalahan jadwal otomatis. Beberapa media sudah mengutipnya.",
+     "opts": [
+      "Menghapus tanpa memberi tahu.",
+      "Meminta media menghapus berita.",
+      "Segera menghubungi pengelola untuk menarik konten, melapor ke atasan, dan menyiapkan klarifikasi resmi.",
+      "Menyalahkan pengelola di grup.",
+      "Membiarkan karena sudah beredar."
+     ],
+     "pts": "31542",
+     "exp": "Penanganan insiden data dengan transparansi."
+    },
+    {
+     "aspek": "Jejaring Kerja",
+     "q": "Dalam pembahasan SE2026, perwakilan asosiasi pelaku usaha khawatir data usaha mereka dipakai untuk penertiban. Mereka meminta jaminan tertulis. Atasan meminta Anda menanggapi.",
+     "opts": [
+      "Mengatakan tidak ada masalah tanpa penjelasan.",
+      "Meminta mereka mengajukan keberatan melalui media.",
+      "Menjelaskan dasar hukum kerahasiaan data dalam statistik, memberi bahan penjelasan resmi, dan menyepakati forum klarifikasi berikutnya.",
+      "Menolak membahas dan mengakhiri rapat.",
+      "Memberi jaminan yang melebihi kewenangan."
+     ],
+     "pts": "31542",
+     "exp": "Kepercayaan dibangun dengan penjelasan hukum."
+    },
+    {
+     "aspek": "Anti Radikalisme",
+     "q": "Seorang mitra lapangan mengajak tim 'mengajari warga' tentang pandangan politik tertentu soal koperasi desa saat pencacahan, katanya 'sekalian dakwah'.",
+     "opts": [
+      "Ikut agar tim kompak.",
+      "Meminta ia melakukannya di luar jam kerja tanpa menegur.",
+      "Membiarkan karena tidak mengganggu.",
+      "Menolak mencampurkan misi pencacahan dengan agitasi, mengingatkan tugas dan etika, dan melaporkan jika berlanjut.",
+      "Mengganti mitra tanpa penjelasan."
+     ],
+     "pts": "24351",
+     "exp": "Tugas sensus netral dan bebas agitasi."
+    },
+    {
+     "aspek": "Sosial Budaya",
+     "q": "Responden menuntut agar Anda 'membela' warga yang terdampak keracunan MBG di desanya karena BPS dianggap bagian pemerintah. Ia menolak menjawab pertanyaan sebelum Anda berjanji.",
+     "opts": [
+      "Menyalahkan pemerintah di depan responden.",
+      "Menunjukkan empati, menjelaskan peran BPS, mengarahkan ke kanal pengaduan resmi, lalu meminta kesediaan menjawab tanpa berjanji di luar kewenangan.",
+      "Berjanji akan membela agar responden mau menjawab.",
+      "Mengabaikan keluhan dan memaksa menjawab.",
+      "Menandai responden sebagai menolak."
+     ],
+     "pts": "45231",
+     "exp": "Empati tanpa janji di luar kewenangan."
+    },
+    {
+     "aspek": "Profesionalisme",
+     "q": "Anda diberi tugas tambahan di luar tupoksi karena kekurangan pegawai pada musim pencacahan. Tugas itu memakan waktu dan Anda khawatir pekerjaan utama terlambat.",
+     "opts": [
+      "Mengerjakan tanpa bicara dan membiarkan pekerjaan utama telat.",
+      "Meminta rekan mengerjakannya.",
+      "Menerima dengan komunikasi, menyusun jadwal prioritas, dan melaporkan kemajuan serta kendala secara berkala kepada atasan.",
+      "Mengerjakan asal selesai.",
+      "Menolak karena bukan tupoksi."
+     ],
+     "pts": "34512",
+     "exp": "Fleksibilitas dengan akuntabilitas."
+    }
+   ]
+  },
+  {
+   "id": "twk",
+   "label": "TWK",
+   "budgetSec": 1500,
+   "pass": 65,
+   "target": 110,
+   "max": 150,
+   "tip": "Ulangi ringkasan topik terlemah, lalu kerjakan 10 soal baru tentang topik itu.",
+   "items": [
+    {
+     "aspek": "UUD 1945",
+     "q": "Setelah Wakil Presiden menyerahkan surat berhenti pada 12 November 2026, MPR menyiapkan pengisian jabatan tersebut. Seorang peserta diskusi menyatakan bahwa Presiden bebas menunjuk siapa pun menjadi Wakil Presiden tanpa proses di MPR karena Presiden adalah kepala pemerintahan. Tanggapan yang paling tepat berdasarkan UUD 1945 adalah...",
+     "opts": [
+      "Keliru, karena Wakil Presiden pengganti harus dipilih langsung rakyat melalui pemilu khusus dalam 60 hari",
+      "Benar, karena Wakil Presiden hanya pembantu sehingga tidak perlu proses konstitusional",
+      "Benar, Pasal 4 ayat (1) memberi Presiden kekuasaan penuh menunjuk Wakil Presiden",
+      "Keliru, karena DPR yang memilih Wakil Presiden dari dua calon yang diusulkan MPR",
+      "Keliru, karena Pasal 8 ayat (2) mengharuskan MPR memilih Wakil Presiden dari dua calon yang diusulkan Presiden"
+     ],
+     "pts": "00005",
+     "exp": "Pasal 8 ayat (2) UUD 1945: dalam hal terjadi kekosongan Wakil Presiden, selambat-lambatnya dalam 60 hari MPR menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan Presiden. Presiden mengusulkan, MPR yang memilih. Pasal 4 ayat (1) mengatur kekuasaan pemerintahan Presiden, bukan penunjukan Wakil Presiden."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Seorang pengamat berpendapat bahwa jika Presiden hanya mengajukan satu nama calon Wakil Presiden kepada MPR, MPR cukup mengesahkannya karena Presiden adalah pengusul. Dilihat dari norma Pasal 8 ayat (2) UUD 1945, pendapat tersebut...",
+     "opts": [
+      "Kurang tepat, sebab jumlah calon ditentukan oleh DPR dalam rapat paripurna",
+      "Tepat, sebab pengusulan adalah hak prerogatif Presiden yang tidak dapat dibatasi",
+      "Kurang tepat, sebab rumusan konstitusi mensyaratkan dua calon sehingga MPR benar-benar memilih",
+      "Tepat, sebab MPR hanya berfungsi sebagai lembaga pengesah",
+      "Tepat, sebab jumlah calon tidak diatur dalam UUD 1945"
+     ],
+     "pts": "00500",
+     "exp": "Pasal 8 ayat (2) menyebut 'dari dua calon yang diusulkan oleh Presiden'. Syarat dua calon menjadikan MPR benar-benar memilih (bukan sekadar mengesahkan), sehingga ada keseimbangan antara pengusul dan pemilih."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Perhatikan pernyataan tentang pengisian kekosongan jabatan Wakil Presiden dan jabatan Presiden-Wakil Presiden berikut.\n(1) Pada kekosongan Wakil Presiden saja, pengusul dua calon adalah Presiden.\n(2) Pada kekosongan Presiden dan Wakil Presiden sekaligus, dua pasangan calon diusulkan partai politik atau gabungan partai politik yang pasangannya meraih suara terbanyak pertama dan kedua pada pemilu sebelumnya.\n(3) Pada kedua keadaan tersebut, batas waktu sidang MPR sama-sama 60 hari.\n\nPernyataan yang benar menurut Pasal 8 ayat (2) dan ayat (3) UUD 1945 adalah...",
+     "opts": [
+      "(1) saja",
+      "(3) saja",
+      "(2) dan (3) saja",
+      "(1) dan (2) saja",
+      "(1), (2), dan (3)"
+     ],
+     "pts": "00050",
+     "exp": "Pernyataan (1) benar (Pasal 8 ayat 2) dan (2) benar (Pasal 8 ayat 3). Pernyataan (3) salah: batas waktu pada ayat (2) adalah 60 hari, sedangkan pada ayat (3) adalah 30 hari."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Sebuah diskusi hipotetis menanyakan: apabila sebelum Wakil Presiden baru terpilih Presiden juga berhenti sehingga kedua jabatan kosong bersamaan, siapa yang menjalankan tugas kepresidenan sementara? Jawaban yang sesuai Pasal 8 ayat (3) UUD 1945 adalah...",
+     "opts": [
+      "Panglima TNI dan Kepala Kepolisian Negara secara bersama-sama",
+      "Ketua Mahkamah Agung dan Ketua Mahkamah Konstitusi secara bersama-sama",
+      "Ketua MPR bersama Ketua DPR dan Ketua DPD",
+      "Menteri Sekretaris Negara dan Jaksa Agung secara bersama-sama",
+      "Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama"
+     ],
+     "pts": "00005",
+     "exp": "Pasal 8 ayat (3): bila Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya secara bersamaan, pelaksana tugas kepresidenan adalah Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama. MPR kemudian menyelenggarakan sidang paling lama 30 hari untuk memilih Presiden dan Wakil Presiden."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Selama jabatan Wakil Presiden kosong, sebagian warganet khawatir pemerintahan berhenti karena 'tidak ada pelaksana tugas Wakil Presiden'. Penjelasan yang paling tepat adalah...",
+     "opts": [
+      "Sidang MPR wajib langsung memberhentikan Presiden",
+      "Presiden tetap memegang kekuasaan pemerintahan menurut Pasal 4 ayat (1); jabatan Wakil Presiden hanya membantu Presiden menurut Pasal 4 ayat (2)",
+      "Pemerintahan memang berhenti sampai Wakil Presiden baru dilantik",
+      "Menteri Koordinator otomatis menjadi pelaksana tugas Wakil Presiden",
+      "Ketua DPR otomatis menjalankan tugas Wakil Presiden"
+     ],
+     "pts": "05000",
+     "exp": "Pasal 4 ayat (1) menempatkan kekuasaan pemerintahan di tangan Presiden, sedangkan ayat (2) menyatakan Presiden dibantu satu Wakil Presiden. Konstitusi tidak menyediakan pelaksana tugas Wakil Presiden; pemerintahan tetap berjalan di bawah Presiden."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Pasal 6A ayat (1) UUD 1945 menyatakan Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat. Namun pada kekosongan Wakil Presiden di tengah masa jabatan, MPR memilih penggantinya. Kesimpulan yang paling tepat adalah...",
+     "opts": [
+      "Pasal 6A telah dicabut oleh Pasal 8 ayat (2)",
+      "Pasal 8 ayat (2) bertentangan dengan Pasal 6A sehingga batal",
+      "Pemilu langsung wajib diulang untuk jabatan Wakil Presiden",
+      "Pasal 6A mengatur pemilihan pasangan pada pemilu, sedangkan Pasal 8 ayat (2) mengatur mekanisme khusus pengisian kekosongan di tengah masa jabatan",
+      "Mekanisme MPR hanya berlaku jika rakyat menyetujuinya melalui referendum"
+     ],
+     "pts": "00050",
+     "exp": "Kedua pasal berlaku berdampingan: Pasal 6A untuk pemilihan pasangan Presiden-Wakil Presiden dalam pemilu, Pasal 8 ayat (2) sebagai ketentuan khusus untuk mengisi kekosongan Wakil Presiden di tengah masa jabatan agar jabatan tidak kosong terlalu lama."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Sebelum amandemen, MPR dikenal sebagai lembaga tertinggi negara. Setelah perubahan UUD 1945, pernyataan yang paling tepat mengenai MPR adalah...",
+     "opts": [
+      "MPR menjadi bagian dari Mahkamah Konstitusi",
+      "MPR hanya bersidang untuk menetapkan APBN",
+      "MPR kini tidak memiliki kewenangan apa pun terkait Presiden dan Wakil Presiden",
+      "MPR tetap lembaga tertinggi yang memegang kedaulatan rakyat sepenuhnya",
+      "MPR berkedudukan sejajar dengan lembaga negara lain, tetapi masih berwenang antara lain melantik Presiden/Wakil Presiden dan memilih Wakil Presiden pada kekosongan jabatan"
+     ],
+     "pts": "00005",
+     "exp": "Setelah amandemen, kedaulatan di tangan rakyat dan dilaksanakan menurut UUD (Pasal 1 ayat 2); MPR bukan lagi lembaga tertinggi. Kewenangannya tetap, misalnya melantik Presiden dan/atau Wakil Presiden (Pasal 3 ayat 2) dan memilih Wakil Presiden pada kekosongan jabatan (Pasal 8 ayat 2)."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Dalam mengisi kekosongan Wakil Presiden, Presiden mengusulkan dua nama dan MPR yang memilih salah satunya. Prinsip ketatanegaraan yang paling tercermin dari pembagian peran ini adalah...",
+     "opts": [
+      "Dominasi eksekutif atas legislatif",
+      "Pemisahan kekuasaan secara mutlak tanpa hubungan antarlembaga",
+      "Supremasi parlemen atas peradilan",
+      "Sentralisasi kekuasaan pada satu lembaga",
+      "Saling mengawasi dan menyeimbangkan (checks and balances) antarlembaga negara"
+     ],
+     "pts": "00005",
+     "exp": "Presiden menentukan dua calon, MPR menentukan pilihan. Tidak ada satu lembaga yang memutuskan sendiri, sehingga tercipta saling mengawasi dan menyeimbangkan antarlembaga negara."
+    },
+    {
+     "aspek": "Hitungan Waktu",
+     "q": "Jika batas 60 hari dalam Pasal 8 ayat (2) dihitung sejak surat berhenti diterima pada 12 November 2026, sidang paripurna pemilihan yang dijadwalkan 11 Desember 2026 jatuh ... hari setelah surat diterima dan menyisakan ... hari dari batas waktu tersebut.",
+     "opts": [
+      "29 hari dan menyisakan 29 hari",
+      "39 hari dan menyisakan 21 hari",
+      "30 hari dan menyisakan 30 hari",
+      "29 hari dan menyisakan 31 hari",
+      "19 hari dan menyisakan 41 hari"
+     ],
+     "pts": "00050",
+     "exp": "Selisih 12 November sampai 11 Desember 2026 adalah 18 hari (sampai 30 November) + 11 hari = 29 hari. Sisa batas = 60 - 29 = 31 hari. Dengan demikian sidang terlaksana jauh sebelum batas konstitusional."
+    },
+    {
+     "aspek": "Tahapan",
+     "q": "Berikut peristiwa pengisian kekosongan Wakil Presiden: (P) MPR menetapkan dua calon dengan Keputusan Pimpinan MPR Nomor 16 Tahun 2026; (Q) Wakil Presiden menyerahkan surat berhenti; (R) Presiden menyerahkan dua nama calon kepada MPR; (S) Tim Verifikasi memeriksa berkas calon; (T) sidang paripurna MPR memilih Wakil Presiden dijadwalkan. Urutan yang benar sesuai kronologi adalah...",
+     "opts": [
+      "Q - R - S - P - T",
+      "Q - S - R - P - T",
+      "R - Q - S - P - T",
+      "Q - R - P - S - T",
+      "Q - R - S - T - P"
+     ],
+     "pts": "50000",
+     "exp": "Kronologi: 12 November 2026 surat berhenti (Q); 23 November Presiden menyerahkan dua nama (R); verifikasi 23 November - 1 Desember (S); 2 Desember penetapan calon dengan Keputusan Pimpinan MPR No. 16 Tahun 2026 (P); sidang paripurna pemilihan dijadwalkan 11 Desember 2026 (T)."
+    },
+    {
+     "aspek": "UUD 1945",
+     "q": "Setelah terpilih, calon Wakil Presiden harus mengucapkan sumpah atau janji jabatan. Dasar konstitusionalnya dan kepada siapa sumpah diucapkan menurut UUD 1945 adalah...",
+     "opts": [
+      "Pasal 7C; di hadapan Mahkamah Konstitusi",
+      "Pasal 4 ayat (2); di hadapan Presiden saja",
+      "Pasal 9 ayat (1); di hadapan MPR atau DPR",
+      "Pasal 6A ayat (1); di hadapan KPU",
+      "Pasal 8 ayat (3); di hadapan Mahkamah Agung"
+     ],
+     "pts": "00500",
+     "exp": "Pasal 9 ayat (1) UUD 1945: sebelum memangku jabatan, Presiden dan Wakil Presiden bersumpah menurut agama atau berjanji dengan sungguh-sungguh di hadapan MPR atau DPR."
+    },
+    {
+     "aspek": "Pancasila",
+     "q": "MPR menyatakan bahwa dalam memilih Wakil Presiden, musyawarah untuk mufakat didahulukan, dan bila tidak tercapai barulah dilakukan pemungutan suara dengan prinsip satu orang satu suara. Nilai Pancasila yang paling tercermin dari tata cara ini adalah...",
+     "opts": [
+      "Sila pertama, karena menekankan ibadah",
+      "Sila keempat, kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+      "Sila kedua, karena menekankan kemanusiaan semata",
+      "Sila ketiga, karena menekankan persatuan wilayah",
+      "Sila kelima, karena menekankan pemerataan ekonomi"
+     ],
+     "pts": "05000",
+     "exp": "Mendahulukan musyawarah untuk mufakat, dengan pemungutan suara sebagai jalan terakhir melalui wakil rakyat di MPR, adalah penerapan sila keempat Pancasila."
+    },
+    {
+     "aspek": "Ekonomi Kerakyatan",
+     "q": "Pasal 33 ayat (1) UUD 1945 menyatakan perekonomian disusun sebagai usaha bersama berdasarkan asas kekeluargaan. Sebagian pengamat menilai pembentukan koperasi desa secara serentak melalui instruksi pemerintah berisiko menyimpang dari prinsip koperasi, sementara pendukungnya menilai langkah itu mempercepat pemerataan ekonomi desa. Penilaian yang paling berimbang adalah...",
+     "opts": [
+      "Koperasi sebaiknya dihapus karena bertentangan dengan Pasal 33",
+      "Kritik pengamat tidak perlu didengar karena program sudah ditetapkan",
+      "Program koperasi tidak boleh dikritik karena menyangkut ekonomi rakyat",
+      "Dukungan pendukung otomatis benar karena sejalan dengan Pasal 33",
+      "Kedua pandangan perlu diuji dengan data pelaksanaan, termasuk apakah prinsip keanggotaan sukarela dan pengelolaan demokratis dalam UU Perkoperasian tetap terjaga"
+     ],
+     "pts": "00005",
+     "exp": "Pasal 33 ayat (1) memberi landasan, tetapi mutu pelaksanaan diuji melalui bukti. UU 25/1992 tentang Perkoperasian menekankan keanggotaan sukarela dan terbuka serta pengelolaan secara demokratis. Penilaian berimbang menimbang kedua sisi dengan data."
+    },
+    {
+     "aspek": "Kebebasan Berpendapat",
+     "q": "Seorang pegawai ASN tidak sepakat dengan sebuah program pemerintah yang sedang ramai diperdebatkan. Ia ingin menyampaikan pandangannya. Sikap yang paling sesuai dengan Pasal 28E ayat (3) dan Pasal 28J ayat (2) UUD 1945 serta etika ASN adalah...",
+     "opts": [
+      "Berhenti melaksanakan tugas yang berkaitan dengan program tersebut sebagai bentuk protes",
+      "Menyebarkan kritik pedas di media sosial atas nama kantor",
+      "Diam sepenuhnya karena ASN tidak memiliki kebebasan berpendapat",
+      "Menyampaikan masukan berbasis data melalui jalur resmi atau forum ilmiah, tanpa menyebarkan hoaks, tanpa membocorkan informasi jabatan, dan tetap melaksanakan tugas",
+      "Mengajak rekan kerja menolak program itu secara terbuka di jam kerja"
+     ],
+     "pts": "00050",
+     "exp": "Pasal 28E ayat (3) menjamin kebebasan menyatakan pendapat, dan Pasal 28J ayat (2) membolehkan pembatasan oleh undang-undang untuk menjamin hak orang lain, moral, ketertiban umum. ASN dapat berpendapat secara santun dan bertanggung jawab, tanpa melanggar kode etik dan tanpa mengabaikan tugas."
+    },
+    {
+     "aspek": "Asas Pemerintahan",
+     "q": "Sebuah unit pelaksana program makan bergizi menetapkan mitra dapur tanpa memeriksa kelengkapan izin dan standar higiene, lalu terjadi gangguan kesehatan pada penerima. Menurut Asas-Asas Umum Pemerintahan yang Baik (UU 30/2014), asas yang paling jelas diabaikan adalah...",
+     "opts": [
+      "Asas keterbukaan",
+      "Asas kepastian hukum",
+      "Asas kecermatan",
+      "Asas ketidakberpihakan",
+      "Asas kepentingan umum"
+     ],
+     "pts": "00500",
+     "exp": "Asas kecermatan menuntut badan atau pejabat memiliki informasi dan dokumen yang lengkap sebagai dasar keputusan. Menetapkan mitra tanpa memeriksa izin dan standar higiene mencerminkan kurangnya kecermatan."
+    },
+    {
+     "aspek": "Akuntabilitas APBN",
+     "q": "Pasal 23 ayat (1) UUD 1945 menyatakan APBN dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besarnya kemakmuran rakyat. Ketika anggaran sebuah program besar dipertanyakan publik, mekanisme konstitusional yang paling relevan untuk memastikan pertanggungjawaban adalah...",
+     "opts": [
+      "Penilaian media sosial sebagai satu-satunya rujukan",
+      "Pengawasan DPR dan pemeriksaan keuangan oleh BPK",
+      "Keputusan sepihak kementerian pelaksana program",
+      "Peninjauan oleh Mahkamah Agung atas setiap belanja",
+      "Pengesahan oleh MPR setiap triwulan"
+     ],
+     "pts": "05000",
+     "exp": "APBN ditetapkan dengan undang-undang melalui pembahasan DPR (Pasal 23 ayat 2), dan pemeriksaan pengelolaan serta tanggung jawab keuangan negara dilakukan oleh BPK (Pasal 23E). Kritik publik melengkapi, bukan menggantikan, mekanisme ini."
+    },
+    {
+     "aspek": "Keterbukaan Informasi",
+     "q": "Warga ingin mengetahui realisasi anggaran dan daftar penerima manfaat sebuah program pemerintah desa. Dasar konstitusional hak warga tersebut dan sikap badan publik yang tepat adalah...",
+     "opts": [
+      "Pasal 33 UUD 1945; informasi program hanya untuk pengurus",
+      "Pasal 27 ayat (3) UUD 1945; informasi hanya untuk aparat pertahanan",
+      "Pasal 31 UUD 1945; informasi hanya untuk lembaga pendidikan",
+      "Pasal 30 UUD 1945; badan publik menolak seluruh permintaan",
+      "Pasal 28F UUD 1945; badan publik membuka informasi publik sesuai UU Keterbukaan Informasi Publik, dengan pengecualian yang diatur undang-undang"
+     ],
+     "pts": "00005",
+     "exp": "Pasal 28F UUD 1945 menjamin hak memperoleh informasi. UU 14/2008 tentang Keterbukaan Informasi Publik mewajibkan badan publik membuka informasi, dengan pengecualian informasi yang dikecualikan menurut undang-undang (misalnya data pribadi)."
+    },
+    {
+     "aspek": "Kebijakan Publik",
+     "q": "Pemerintah menyatakan sebuah program tetap berjalan sambil terus dievaluasi, sementara sebagian pihak mendesak penghentian sementara. Pendekatan yang paling selaras dengan tata kelola berbasis bukti adalah...",
+     "opts": [
+      "Menolak semua evaluasi karena akan melemahkan program",
+      "Menentukan keputusan berdasarkan data independen tentang dampak, biaya, dan risiko, dengan indikator yang jelas dan dipublikasikan",
+      "Menghentikan program tanpa kajian untuk menghindari kritik",
+      "Menentukan keputusan berdasarkan jumlah komentar di media sosial",
+      "Menyerahkan keputusan sepenuhnya kepada pihak yang paling vokal"
+     ],
+     "pts": "05000",
+     "exp": "Tata kelola yang baik menuntut keputusan yang berdasar bukti: indikator terukur, data independen, dan transparansi hasil. Ini juga menunjukkan pentingnya peran statistik resmi yang berintegritas."
+    },
+    {
+     "aspek": "Pancasila",
+     "q": "Perhatikan pernyataan tentang sikap warga negara terhadap program pemerintah yang diperdebatkan.\n(1) Mengkritik program pemerintah secara santun dan berbasis data adalah bagian dari partisipasi dalam demokrasi Pancasila.\n(2) Mendukung program pemerintah dengan alasan rasional juga merupakan hak warga negara.\n(3) Perbedaan pendapat harus diselesaikan dengan intimidasi terhadap pihak yang berbeda.\n\nPernyataan yang benar adalah...",
+     "opts": [
+      "(1) saja",
+      "(1) dan (2) saja",
+      "(2) dan (3) saja",
+      "(3) saja",
+      "(1), (2), dan (3)"
+     ],
+     "pts": "05000",
+     "exp": "Kritik dan dukungan yang santun dan berbasis data sama-sama sah dalam demokrasi Pancasila (sila keempat). Intimidasi bertentangan dengan sila kedua dan keempat sehingga pernyataan (3) salah."
+    },
+    {
+     "aspek": "Hierarki Regulasi",
+     "q": "Pelaksanaan percepatan pembentukan koperasi desa dilandasi sebuah Instruksi Presiden (Inpres 9 Tahun 2025). Pernyataan yang paling tepat tentang kedudukan Inpres dalam sistem peraturan perundang-undangan adalah...",
+     "opts": [
+      "Inpres tidak termasuk jenis peraturan perundang-undangan dalam hierarki Pasal 7 UU 12/2011, melainkan instruksi kepada pejabat tertentu untuk melaksanakan tugas",
+      "Inpres hanya berlaku untuk lembaga yudikatif",
+      "Inpres setara dengan Peraturan Daerah",
+      "Inpres berkedudukan di atas undang-undang",
+      "Inpres dapat membatalkan undang-undang"
+     ],
+     "pts": "50000",
+     "exp": "Hierarki dalam Pasal 7 UU 12/2011 mencakup UUD 1945, TAP MPR, UU/Perppu, PP, Perpres, Perda Provinsi, dan Perda Kabupaten/Kota. Inpres tidak termasuk di dalamnya; ia berupa instruksi Presiden kepada pejabat tertentu."
+    },
+    {
+     "aspek": "Hukum Pidana",
+     "q": "UU Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana (KUHP baru) diundangkan pada 2 Januari 2023 dan memberi masa transisi tiga tahun. Berdasarkan hal itu, KUHP baru mulai berlaku pada...",
+     "opts": [
+      "17 Agustus 2026",
+      "2 Januari 2025",
+      "2 Januari 2026",
+      "2 Januari 2027",
+      "2 Januari 2024"
+     ],
+     "pts": "00500",
+     "exp": "Masa transisi tiga tahun sejak 2 Januari 2023 berakhir pada 2 Januari 2026, sehingga KUHP baru berlaku sejak tanggal tersebut."
+    },
+    {
+     "aspek": "Netralitas ASN",
+     "q": "Seorang pegawai negeri sipil di sebuah instansi diminta atasannya membagikan pesan berantai berisi dukungan kepada salah satu figur politik yang sedang dibicarakan publik, menggunakan akun resmi kantor. Sikap yang paling sesuai dengan UU 20/2023 tentang ASN adalah...",
+     "opts": [
+      "Menghapus pesan lalu berpura-pura tidak menerima",
+      "Membagikan pesan agar tidak dianggap membangkang",
+      "Mengomentari pesan dengan dukungan kepada figur lain",
+      "Membagikan pesan tetapi memakai akun pribadi dan jam kerja",
+      "Menolak dengan sopan karena ASN wajib menjaga netralitas dan tidak boleh menggunakan akun atau fasilitas kantor untuk kepentingan politik, serta melaporkannya melalui jalur etik bila perlu"
+     ],
+     "pts": "00005",
+     "exp": "ASN wajib bersikap profesional, bebas dari pengaruh dan intervensi politik, serta tidak memihak. Menggunakan fasilitas negara untuk dukungan politik melanggar prinsip itu. Menolak secara santun dan memakai jalur etik adalah langkah yang benar."
+    },
+    {
+     "aspek": "Integritas Data",
+     "q": "Seorang pejabat sebuah kementerian meminta statistisi BPS 'menyesuaikan' angka capaian program agar tampak berhasil di rapat pimpinan. Statistisi tersebut memiliki data hasil survei yang sah. Tindakan yang paling tepat adalah...",
+     "opts": [
+      "Mengubah angka bila diminta tertulis oleh pejabat tersebut",
+      "Menahan data tanpa penjelasan agar tidak menimbulkan polemik",
+      "Menolak mengubah angka, menjelaskan metodologi dan keterbatasan data secara profesional, serta melaporkan tekanan tersebut kepada atasan",
+      "Mengubah angka secukupnya demi menjaga hubungan baik antarinstansi",
+      "Menyerahkan data mentah tanpa dokumentasi metadata"
+     ],
+     "pts": "00500",
+     "exp": "Independensi profesional adalah prinsip dasar statistik resmi: data harus dikumpulkan dan disajikan menurut kaidah ilmiah, bukan keinginan pihak yang berkepentingan. Statistisi menjaga integritas dan transparan tentang metodologi, serta melaporkan tekanan yang diterima."
+    },
+    {
+     "aspek": "Satu Data",
+     "q": "Dua dinas di sebuah kabupaten menyajikan angka jumlah penduduk miskin yang berbeda untuk wilayah yang sama karena definisi dan metode yang berbeda. Penerapan prinsip Satu Data Indonesia (Perpres 39/2019) yang paling tepat untuk mengatasi hal ini adalah...",
+     "opts": [
+      "Menghapus salah satu dinas",
+      "Menggunakan survei internal masing-masing tanpa koordinasi",
+      "Menetapkan standar data, metadata, dan kode referensi yang sama serta menjamin interoperabilitas, dengan BPS sebagai pembina data statistik",
+      "Memilih angka yang paling tinggi",
+      "Membiarkan kedua angka beredar agar ada pilihan"
+     ],
+     "pts": "00500",
+     "exp": "Satu Data Indonesia menekankan standar data, metadata, interoperabilitas, serta kode referensi dan data induk. BPS membina data statistik sehingga definisi dan metodenya seragam dan data dapat dibandingkan dan dipakai bersama."
+    },
+    {
+     "aspek": "Satu Data",
+     "q": "Inpres 4 Tahun 2025 mengatur Data Tunggal Sosial dan Ekonomi Nasional (DTSEN). Dalam konteks penyaluran bantuan sosial, manfaat utama penggunaan data tunggal sebagai rujukan bersama adalah...",
+     "opts": [
+      "Menjamin tidak ada satu pun kesalahan data",
+      "Menjadikan satu kementerian pemilik tunggal seluruh data",
+      "Menghilangkan kebutuhan verifikasi lapangan sama sekali",
+      "Mengganti seluruh survei BPS dengan data administrasi",
+      "Mengurangi tumpang tindih dan ketidaksesuaian sasaran antarprogram karena semua program merujuk basis data yang sama"
+     ],
+     "pts": "00005",
+     "exp": "Data tunggal menjadi rujukan bersama sehingga program tidak memakai basis data berbeda yang berpotensi menimbulkan tumpang tindih atau salah sasaran. Tetap diperlukan verifikasi dan pemutakhiran berkala."
+    },
+    {
+     "aspek": "Literasi Digital",
+     "q": "Beredar pesan viral di grup pesan yang mengklaim sudah ada hasil pemilihan Wakil Presiden, padahal sidang pemilihan belum berlangsung menurut jadwal resmi. Langkah yang paling tepat adalah...",
+     "opts": [
+      "Membalas dengan hoaks lain agar seimbang",
+      "Meneruskan pesan karena sudah banyak yang membagikan",
+      "Menunggu hingga pesan menjadi viral baru diperiksa",
+      "Memeriksa sumber resmi seperti situs MPR dan kanal berita tepercaya, tidak meneruskan pesan yang belum terverifikasi, dan mengingatkan pengirim",
+      "Meneruskan pesan disertai tanda tanya"
+     ],
+     "pts": "00050",
+     "exp": "Literasi digital mengharuskan verifikasi ke sumber primer sebelum membagikan informasi. Meneruskan pesan yang belum terbukti dapat menyebarkan hoaks dan merusak kepercayaan publik."
+    },
+    {
+     "aspek": "Bhinneka Tunggal Ika",
+     "q": "Di sebuah kantor, rekan-rekan memiliki pilihan dukungan politik yang berbeda terhadap isu yang sedang ramai, sehingga suasana kerja menegang. Tindakan yang paling mencerminkan semangat Bhinneka Tunggal Ika (Pasal 36A UUD 1945) dan sila ketiga Pancasila adalah...",
+     "opts": [
+      "Mengelompokkan rekan berdasarkan pilihan politik agar tidak berselisih",
+      "Menjaga ruang kerja tetap profesional, menghargai perbedaan, menghindari perdebatan politik yang memecah tim, dan mengutamakan tujuan bersama",
+      "Menghindari rekan yang berbeda pandangan",
+      "Memaksa semua rekan menyepakati satu pandangan",
+      "Mengejek pandangan yang berbeda dengan candaan"
+     ],
+     "pts": "05000",
+     "exp": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Menghargai perbedaan dan menjaga persatuan serta profesionalitas kerja adalah wujud sila ketiga dalam kehidupan sehari-hari."
+    },
+    {
+     "aspek": "Bela Negara",
+     "q": "Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945 mengatur hak dan kewajiban warga negara dalam pembelaan negara. Contoh bela negara nonmiliter yang paling relevan bagi seorang statistisi adalah...",
+     "opts": [
+      "Menghasilkan data yang akurat, independen, dan dapat dipertanggungjawabkan bagi perencanaan pembangunan nasional",
+      "Mengikuti latihan senjata tanpa penugasan resmi",
+      "Menolak semua penugasan di luar kota",
+      "Merahasiakan seluruh hasil statistik dari publik",
+      "Menyebarkan angka yang belum diverifikasi demi dukungan publik"
+     ],
+     "pts": "50000",
+     "exp": "Bela negara tidak terbatas pada bidang militer; setiap warga dapat berkontribusi sesuai profesinya. Data statistik yang berkualitas dan berintegritas menopang perencanaan dan kedaulatan data nasional."
+    },
+    {
+     "aspek": "Kebebasan Berpendapat",
+     "q": "Sekelompok warga berunjuk rasa menyampaikan penolakan terhadap sebuah kebijakan. Sebagian peserta memblokir total jalan utama sehingga ambulans tidak dapat lewat. Penilaian yang paling tepat berdasarkan Pasal 28E ayat (3) dan Pasal 28J ayat (2) UUD 1945 serta UU 9/1998 adalah...",
+     "opts": [
+      "Menyampaikan pendapat di muka umum dijamin, tetapi pelaksanaannya harus menghormati hak orang lain dan ketertiban umum, sehingga memblokir jalan hingga menghalangi ambulans tidak dibenarkan",
+      "Pembatasan hanya boleh dilakukan atas perintah kepala daerah tanpa dasar hukum",
+      "Unjuk rasa selalu dilarang dalam negara hukum",
+      "Seluruh tindakan sah karena kebebasan berpendapat tidak dapat dibatasi",
+      "Hanya pejabat yang berhak menyampaikan pendapat di muka umum"
+     ],
+     "pts": "50000",
+     "exp": "Kebebasan berpendapat dijamin (Pasal 28E ayat 3), tetapi dapat dibatasi oleh undang-undang untuk menjamin hak dan kebebasan orang lain serta ketertiban umum (Pasal 28J ayat 2). UU 9/1998 menekankan penyampaian pendapat secara bertanggung jawab dan tertib."
+    },
+    {
+     "aspek": "Pelindungan Data Pribadi",
+     "q": "Dalam sebuah survei, responden memberikan data pribadi dan penghasilan dengan jaminan kerahasiaan. Seorang pihak meminta daftar nama beserta penghasilan responden untuk keperluan promosi. Menurut prinsip kerahasiaan statistik dan UU 27/2022 tentang Pelindungan Data Pribadi, tindakan yang tepat adalah...",
+     "opts": [
+      "Menolak membuka data individual, dan hanya menyajikan data agregat yang tidak dapat mengidentifikasi responden",
+      "Mempublikasikan data di media sosial agar transparan",
+      "Memberikan daftar karena pihak tersebut mengaku pejabat",
+      "Menjual data kepada pihak yang membayar paling tinggi",
+      "Memberikan sebagian nama saja"
+     ],
+     "pts": "50000",
+     "exp": "Data individual responden dijaga kerahasiaannya dan hanya digunakan untuk keperluan statistik. Penyajian dilakukan dalam bentuk agregat. Pembukaan data pribadi untuk tujuan di luar statistik, termasuk promosi, melanggar jaminan kerahasiaan dan prinsip pelindungan data pribadi."
+    }
+   ]
+  },
+  {
+   "id": "tiu",
+   "label": "TIU",
+   "budgetSec": 2400,
+   "pass": 80,
+   "target": 135,
+   "max": 175,
+   "tip": "Latih topik terlemah dengan batas waktu 1 menit per soal. Soal figural berbentuk simbol teks; tambahkan latihan gambar dari try out.",
+   "items": [
+    {
+     "aspek": "Silogisme",
+     "q": "Premis 1: Jika kuesioner direvisi dan pilot dilakukan, maka kegiatan lapangan dimulai.\nPremis 2: Jika kegiatan lapangan dimulai, maka rapat koordinasi tidak ditunda.\nPremis 3: Rapat koordinasi ditunda atau anggaran tambahan disetujui.\nPremis 4: Anggaran tambahan tidak disetujui.\n\nKesimpulan yang pasti benar adalah...",
+     "opts": [
+      "Kuesioner tidak direvisi atau pilot tidak dilakukan.",
+      "Kuesioner tidak direvisi dan pilot tidak dilakukan.",
+      "Kuesioner direvisi, tetapi pilot tidak dilakukan.",
+      "Pilot dilakukan atau lapangan dimulai.",
+      "Tidak dapat disimpulkan."
+     ],
+     "pts": "50000",
+     "exp": "Dari premis 3 dan 4, rapat ditunda. Dari premis 2 (modus tollens), lapangan tidak dimulai. Dari premis 1, 'direvisi dan pilot' salah, yang ekuivalen dengan 'tidak direvisi atau tidak pilot'. Pilihan lain lebih kuat daripada yang dijamin premis."
+    },
+    {
+     "aspek": "Silogisme",
+     "q": "Premis 1: Semua peneliti yang menulis jurnal adalah dosen.\nPremis 2: Tidak ada dosen yang bekerja di BPS.\nPremis 3: Sebagian pegawai BPS adalah peneliti.\n\nKesimpulan yang pasti benar adalah...",
+     "opts": [
+      "Semua peneliti adalah dosen.",
+      "Sebagian peneliti tidak menulis jurnal.",
+      "Semua pegawai BPS menulis jurnal.",
+      "Sebagian dosen adalah peneliti.",
+      "Sebagian dosen menulis jurnal."
+     ],
+     "pts": "05000",
+     "exp": "Ada peneliti yang pegawai BPS. Ia bukan dosen (premis 2). Jika ia menulis jurnal, premis 1 mengharuskannya menjadi dosen, sehingga ia pasti tidak menulis jurnal."
+    },
+    {
+     "aspek": "Silogisme",
+     "q": "Pernyataan: 'Jika seorang kandidat tidak menguasai R maupun Python, maka ia tidak diterima.'\n\nPernyataan yang ekuivalen dengan pernyataan tersebut adalah...",
+     "opts": [
+      "Ia diterima atau tidak menguasai R maupun Python.",
+      "Jika ia diterima, maka ia menguasai R dan Python.",
+      "Jika ia diterima, maka ia menguasai R atau Python.",
+      "Jika ia menguasai R atau Python, maka ia diterima.",
+      "Jika ia tidak diterima, maka ia tidak menguasai R maupun Python."
+     ],
+     "pts": "00500",
+     "exp": "Kontraposisi dari (bukan R dan bukan P) -> bukan A adalah A -> (R atau P). Pilihan lain adalah konvers, invers, atau pernyataan dengan nilai kebenaran berbeda."
+    },
+    {
+     "aspek": "Silogisme",
+     "q": "Pernyataan: 'Tidak benar bahwa (survei dilaksanakan dan data valid) atau laporan terbit.'\n\nIngkaran yang dimaksud ekuivalen dengan...",
+     "opts": [
+      "Survei tidak dilaksanakan atau data tidak valid, atau laporan tidak terbit.",
+      "Survei dilaksanakan dan data valid, tetapi laporan tidak terbit.",
+      "Jika survei dilaksanakan dan data valid, maka laporan tidak terbit.",
+      "Survei tidak dilaksanakan dan data tidak valid, dan laporan tidak terbit.",
+      "Survei tidak dilaksanakan atau data tidak valid, dan laporan tidak terbit."
+     ],
+     "pts": "00005",
+     "exp": "Hukum De Morgan: tidak(X atau L) = tidak X dan tidak L. Dengan X = (S dan V), tidak X = (tidak S atau tidak V). Maka hasilnya (tidak S atau tidak V) dan tidak L."
+    },
+    {
+     "aspek": "Silogisme",
+     "q": "Premis 1: Tepat satu dari tim A atau tim B yang memenangkan tender.\nPremis 2: Jika tim A menang, maka kontrak ditandatangani.\nPremis 3: Jika tim B menang, maka mitra lokal dilibatkan.\nPremis 4: Jika mitra lokal dilibatkan, maka notifikasi tidak dikirim.\nPremis 5: Kontrak tidak ditandatangani.\n\nKesimpulan yang pasti benar adalah...",
+     "opts": [
+      "Tim B menang dan notifikasi tidak dikirim.",
+      "Tim A menang dan mitra dilibatkan.",
+      "Kontrak ditandatangani atau notifikasi dikirim.",
+      "Tim B menang dan notifikasi dikirim.",
+      "Tidak dapat disimpulkan."
+     ],
+     "pts": "50000",
+     "exp": "Kontrak tidak ditandatangani sehingga tim A tidak menang (modus tollens). Karena tepat satu pemenang, tim B menang, mitra dilibatkan, dan notifikasi tidak dikirim."
+    },
+    {
+     "aspek": "Penalaran Induktif",
+     "q": "Pengamatan terhadap pasangan nilai (x, y): (2, 5), (3, 10), (4, 17), (5, 26). Jika pola yang sama berlaku, nilai y untuk x = 8 adalah...",
+     "opts": [
+      "65",
+      "57",
+      "73",
+      "50",
+      "64"
+     ],
+     "pts": "50000",
+     "exp": "Pola y = x^2 + 1 (satu-satunya kuadrat berkoefisien bulat yang cocok dengan empat data). Untuk x = 8: 64 + 1 = 65."
+    },
+    {
+     "aspek": "Penalaran Induktif",
+     "q": "Suatu aturan mengubah bilangan dua angka: 23 menjadi 13, 41 menjadi 17, 56 menjadi 61, dan 70 menjadi 49. Menurut aturan yang sama, bilangan 84 menjadi...",
+     "opts": [
+      "12",
+      "32",
+      "20",
+      "80",
+      "96"
+     ],
+     "pts": "00050",
+     "exp": "Aturannya adalah jumlah kuadrat digit: 2^2+3^2 = 13, 4^2+1^2 = 17, 5^2+6^2 = 61, 7^2+0^2 = 49. Maka 84 menjadi 8^2+4^2 = 80."
+    },
+    {
+     "aspek": "Penalaran Induktif",
+     "q": "Operasi # didefinisikan pada dua bilangan: 3 # 2 = 11, 4 # 1 = 5, 5 # 3 = 28, dan 2 # 6 = 28. Menurut pola yang sama, nilai 6 # 4 adalah...",
+     "opts": [
+      "52",
+      "46",
+      "34",
+      "58",
+      "40"
+     ],
+     "pts": "05000",
+     "exp": "Pola yang cocok: a # b = 2ab - a + b. Cek: 2(3)(2) - 3 + 2 = 11; 2(4)(1) - 4 + 1 = 5; 2(5)(3) - 5 + 3 = 28; 2(2)(6) - 2 + 6 = 28. Maka 6 # 4 = 48 - 6 + 4 = 46."
+    },
+    {
+     "aspek": "Penalaran Analitis",
+     "q": "Enam orang (Ari, Budi, Citra, Dedi, Eka, Fani) duduk sebaris pada kursi bernomor 1 sampai 6 dari kiri ke kanan. Diketahui:\n(1) Ari dan Budi duduk bersebelahan.\n(2) Citra tidak duduk di ujung.\n(3) Eka duduk tepat di sebelah kanan Dedi.\n(4) Fani duduk di salah satu ujung.\n(5) Budi duduk tepat di sebelah kanan Citra.\n(6) Ari tidak duduk di ujung.\n\nPernyataan yang pasti benar adalah...",
+     "opts": [
+      "Dedi duduk bersebelahan dengan Fani.",
+      "Fani duduk bersebelahan dengan Citra.",
+      "Citra duduk di kursi ke-2 atau ke-3.",
+      "Eka duduk di salah satu ujung.",
+      "Ari duduk di kursi ke-4."
+     ],
+     "pts": "00500",
+     "exp": "Budi tepat di kanan Citra, dan Ari bersebelahan dengan Budi; sisi kiri Budi sudah ditempati Citra, sehingga Ari di kanan Budi: urutan Citra, Budi, Ari. Dengan Citra dan Ari tidak di ujung, ada dua susunan: Fani, Citra, Budi, Ari, Dedi, Eka atau Dedi, Eka, Citra, Budi, Ari, Fani. Pada keduanya Citra duduk di kursi 2 atau 3. Pernyataan lain hanya benar pada satu susunan."
+    },
+    {
+     "aspek": "Penalaran Analitis",
+     "q": "Tujuh kegiatan pengolahan (Editing, Koding, Entri, Validasi, Tabulasi, Analisis, Diseminasi) dijadwalkan pada hari ke-1 sampai ke-7, satu kegiatan per hari. Diketahui:\n(1) Diseminasi pada hari terakhir.\n(2) Validasi tepat sehari setelah Entri.\n(3) Koding sebelum Entri.\n(4) Tabulasi dan Analisis keduanya setelah Validasi.\n(5) Tabulasi tidak tepat sehari setelah Validasi.\n(6) Editing bukan hari pertama dan dilaksanakan sebelum Tabulasi.\n\nPernyataan yang pasti benar adalah...",
+     "opts": [
+      "Entri dilaksanakan pada hari kedua.",
+      "Koding dilaksanakan pada hari pertama.",
+      "Editing dilaksanakan sebelum Validasi.",
+      "Tabulasi dilaksanakan pada hari kelima.",
+      "Analisis dilaksanakan sebelum Tabulasi."
+     ],
+     "pts": "05000",
+     "exp": "Koding harus sebelum Entri-Validasi, dan satu-satunya kegiatan yang boleh mendahului Koding adalah Editing, yang dilarang di hari pertama. Maka Koding pasti hari pertama. Pada empat susunan yang mungkin, Editing, Analisis, dan Tabulasi dapat bertukar urutan sehingga pernyataan lain tidak selalu benar."
+    },
+    {
+     "aspek": "Penalaran Analitis",
+     "q": "Enam orang (Gita, Hari, Indra, Joko, Kirana, Lutfi) dibagi menjadi tiga tim bernomor 1, 2, 3, masing-masing dua orang. Diketahui:\n(1) Gita dan Hari tidak satu tim.\n(2) Lutfi satu tim dengan Gita.\n(3) Indra satu tim dengan Joko.\n(4) Kirana tidak di tim 1.\n(5) Joko tidak di tim 3.\n(6) Nomor tim Hari tepat satu lebih besar daripada nomor tim Indra.\n(7) Kirana satu tim dengan Hari.\n\nPernyataan yang pasti benar adalah...",
+     "opts": [
+      "Lutfi dan Indra berada dalam satu tim.",
+      "Kirana berada di tim 2.",
+      "Tim 2 beranggotakan Indra dan Joko, atau Hari dan Kirana.",
+      "Gita berada di tim 1.",
+      "Hari berada di tim 3."
+     ],
+     "pts": "00500",
+     "exp": "Terbentuk tiga pasangan: Gita-Lutfi, Indra-Joko, Hari-Kirana. Indra-Joko di tim 1 atau 2, dan Hari-Kirana tepat satu nomor di atasnya sehingga di tim 2 atau 3. Pasangan Gita-Lutfi menempati sisanya. Dalam kedua kemungkinan, tim 2 berisi Indra-Joko atau Hari-Kirana."
+    },
+    {
+     "aspek": "Penalaran Analitis",
+     "q": "Lima orang (A, B, C, D, E) masing-masing selalu jujur atau selalu berbohong. Pernyataan mereka:\nA: 'B berbohong.'\nB: 'C jujur.'\nC: 'A dan D sama-sama berbohong.'\nD: 'E jujur.'\nE: 'Tepat satu dari A dan D yang jujur.'\n\nOrang yang jujur adalah...",
+     "opts": [
+      "A, D, dan E",
+      "B, C, dan E",
+      "A dan D",
+      "Hanya C",
+      "B dan C"
+     ],
+     "pts": "00005",
+     "exp": "Uji seluruh 32 kombinasi: hanya satu yang konsisten, yaitu B dan C jujur serta A, D, E berbohong. Cek: A berbohong karena B jujur; C benar bahwa A dan D berbohong; E berbohong karena A dan D sama-sama berbohong (bukan tepat satu jujur)."
+    },
+    {
+     "aspek": "Berhitung",
+     "q": "Perbandingan dua bilangan positif adalah 3 : 5. Jika masing-masing bilangan ditambah 10, perbandingannya menjadi 2 : 3. Selisih kuadrat kedua bilangan semula adalah...",
+     "opts": [
+      "1.200",
+      "1.400",
+      "1.600",
+      "1.800",
+      "2.000"
+     ],
+     "pts": "00500",
+     "exp": "Misalkan bilangan 3k dan 5k. (3k+10)/(5k+10) = 2/3 sehingga 9k+30 = 10k+20 dan k = 10. Bilangan semula 30 dan 50, selisih kuadrat 2.500 - 900 = 1.600."
+    },
+    {
+     "aspek": "Berhitung",
+     "q": "Nilai dari (2^(x+1) x 3^x) / 6^(x-1) untuk setiap bilangan bulat x adalah...",
+     "opts": [
+      "6",
+      "9",
+      "12",
+      "18",
+      "Bergantung pada x"
+     ],
+     "pts": "00500",
+     "exp": "6^(x-1) = 2^(x-1) x 3^(x-1). Maka hasil = 2^((x+1)-(x-1)) x 3^(x-(x-1)) = 2^2 x 3 = 12, tidak bergantung pada x."
+    },
+    {
+     "aspek": "Berhitung",
+     "q": "Harga sebuah barang Rp250.000. Ia mendapat diskon 20%, kemudian diskon tambahan 10% dari harga setelah diskon pertama, lalu dikenai PPN 11% dari harga setelah kedua diskon. Jumlah yang dibayar adalah...",
+     "opts": [
+      "Rp195.000",
+      "Rp199.800",
+      "Rp200.000",
+      "Rp202.500",
+      "Rp205.500"
+     ],
+     "pts": "05000",
+     "exp": "250.000 x 0,8 = 200.000. Dikali 0,9 = 180.000. Ditambah PPN 11%: 180.000 x 1,11 = 199.800. Dua diskon 20% dan 10% bukan diskon 30%."
+    },
+    {
+     "aspek": "Berhitung",
+     "q": "Pada barisan aritmetika, suku ke-3 adalah 11 dan suku ke-7 adalah 27. Jumlah 20 suku pertama barisan tersebut adalah...",
+     "opts": [
+      "780",
+      "800",
+      "820",
+      "840",
+      "860"
+     ],
+     "pts": "00500",
+     "exp": "Selisih 4d = 16 sehingga d = 4 dan a = 11 - 8 = 3. S20 = 20/2 x (2 x 3 + 19 x 4) = 10 x 82 = 820."
+    },
+    {
+     "aspek": "Deret Angka",
+     "q": "Tentukan suku berikutnya: 1, 2, 3, 7, 22, 155, ...",
+     "opts": [
+      "3.410",
+      "3.411",
+      "1.705",
+      "3.333",
+      "177"
+     ],
+     "pts": "05000",
+     "exp": "Setiap suku adalah hasil kali dua suku sebelumnya ditambah 1: 1x2+1 = 3, 2x3+1 = 7, 3x7+1 = 22, 7x22+1 = 155. Berikutnya 22 x 155 + 1 = 3.411."
+    },
+    {
+     "aspek": "Deret Angka",
+     "q": "Tentukan suku berikutnya: 2, 3, 6, 8, 16, 19, 38, 42, ...",
+     "opts": [
+      "46",
+      "80",
+      "84",
+      "88",
+      "90"
+     ],
+     "pts": "00500",
+     "exp": "Operasi berselang-seling: +1, x2, +2, x2, +3, x2, +4, lalu x2. 42 x 2 = 84."
+    },
+    {
+     "aspek": "Deret Angka",
+     "q": "Perhatikan tabel berikut.\nA   B   C\n1   2   7\n2   3   19\n3   4   37\n4   5   61\n5   6   x\n\nNilai x yang tepat adalah...",
+     "opts": [
+      "85",
+      "89",
+      "91",
+      "93",
+      "97"
+     ],
+     "pts": "00500",
+     "exp": "Pola: C = A^2 + A x B + B^2. Untuk A = 5 dan B = 6: 25 + 30 + 36 = 91. (Cek baris 4: 16 + 20 + 25 = 61.)"
+    },
+    {
+     "aspek": "Deret Angka",
+     "q": "Tentukan suku berikutnya: 1, 3, 8, 18, 35, 61, ...",
+     "opts": [
+      "92",
+      "96",
+      "98",
+      "100",
+      "102"
+     ],
+     "pts": "00500",
+     "exp": "Selisih antar suku: 2, 5, 10, 17, 26, yaitu n^2 + 1 untuk n = 1, 2, 3, .... Selisih berikutnya 6^2 + 1 = 37 sehingga suku berikutnya 61 + 37 = 98."
+    },
+    {
+     "aspek": "Perbandingan Kuantitatif",
+     "q": "Sebuah kotak berisi 6 bola merah dan 4 bola biru. Empat bola diambil secara acak.\nP = peluang tepat 2 bola merah jika pengambilan TANPA pengembalian\nQ = peluang tepat 2 bola merah jika pengambilan DENGAN pengembalian\n\nHubungan yang benar adalah...",
+     "opts": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "Hubungan P dan Q tidak dapat ditentukan",
+      "P = 2Q"
+     ],
+     "pts": "50000",
+     "exp": "P = C(6,2) x C(4,2) / C(10,4) = 90/210 = 3/7 = 0,4286. Q = C(4,2) x 0,6^2 x 0,4^2 = 6 x 0,36 x 0,16 = 0,3456. Maka P > Q."
+    },
+    {
+     "aspek": "Perbandingan Kuantitatif",
+     "q": "Berapa persen siswa dalam suatu kelas yang berjenis kelamin laki-laki?\n(1) Rata-rata nilai ujian siswa laki-laki 70, siswa perempuan 80, dan rata-rata seluruh siswa di kelas 76.\n(2) Jumlah siswa di kelas adalah 40 orang.\n\nDari data tersebut...",
+     "opts": [
+      "Pernyataan (1) saja cukup, pernyataan (2) tidak cukup.",
+      "Pernyataan (2) saja cukup, pernyataan (1) tidak cukup.",
+      "Pernyataan (1) dan (2) bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+      "Pernyataan (1) saja atau (2) saja sudah cukup.",
+      "Pernyataan (1) dan (2) bersama-sama pun tidak cukup."
+     ],
+     "pts": "50000",
+     "exp": "Dari (1): 70p + 80(1 - p) = 76 sehingga p = 0,4 atau 40%. Jumlah siswa tidak diperlukan karena yang ditanyakan persentase. (2) saja tidak memberi informasi tentang komposisi."
+    },
+    {
+     "aspek": "Perbandingan Kuantitatif",
+     "q": "Bandingkan dua kuantitas berikut.\nP = 2^30\nQ = 3^20\n\nHubungan yang benar adalah...",
+     "opts": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "Hubungan P dan Q tidak dapat ditentukan",
+      "P = 2Q"
+     ],
+     "pts": "05000",
+     "exp": "2^30 = (2^3)^10 = 8^10 sedangkan 3^20 = (3^2)^10 = 9^10. Karena 8^10 < 9^10, maka P < Q."
+    },
+    {
+     "aspek": "Soal Cerita",
+     "q": "Kendaraan pertama berangkat dari kota A menuju kota B (jarak 300 km) dengan kecepatan tetap 60 km/jam. Satu jam kemudian kendaraan kedua menyusul dari kota A dengan kecepatan tetap 80 km/jam. Kendaraan kedua menyusul kendaraan pertama pada jarak ... dari kota A.",
+     "opts": [
+      "200 km",
+      "220 km",
+      "240 km",
+      "260 km",
+      "300 km"
+     ],
+     "pts": "00500",
+     "exp": "Misalkan waktu kendaraan pertama t. 60t = 80(t - 1) sehingga t = 4 jam dan jarak 240 km. Kendaraan kedua tiba di B setelah 1 + 3,75 = 4,75 jam, jadi penyusulan terjadi sebelum kota B."
+    },
+    {
+     "aspek": "Soal Cerita",
+     "q": "Sebanyak 40 liter larutan berkadar 30% dicampur dengan x liter larutan berkadar 60% sehingga diperoleh larutan berkadar 50%. Nilai x adalah...",
+     "opts": [
+      "40 liter",
+      "60 liter",
+      "80 liter",
+      "100 liter",
+      "120 liter"
+     ],
+     "pts": "00500",
+     "exp": "Zat terlarut: 0,3 x 40 + 0,6x = 0,5(40 + x). 12 + 0,6x = 20 + 0,5x sehingga 0,1x = 8 dan x = 80."
+    },
+    {
+     "aspek": "Soal Cerita",
+     "q": "Dari 7 petugas (4 pria dan 3 wanita) dibentuk tim beranggotakan 4 orang yang memuat paling sedikit 1 wanita, kemudian seorang ketua dipilih dari anggota pria dalam tim itu. Banyaknya cara membentuk tim beserta ketuanya adalah...",
+     "opts": [
+      "34",
+      "68",
+      "76",
+      "84",
+      "136"
+     ],
+     "pts": "00500",
+     "exp": "Hitung per jumlah wanita w: w = 1 ada 12 tim x 3 pria = 36; w = 2 ada 18 tim x 2 pria = 36; w = 3 ada 4 tim x 1 pria = 4. Total 36 + 36 + 4 = 76."
+    },
+    {
+     "aspek": "Figural Serial",
+     "q": "Tentukan gambar berikutnya pada pola berikut:\n▲   ●   □   ◆   ▲▲   ○○   ■■   ?",
+     "opts": [
+      "◆◆",
+      "◇◇",
+      "◆",
+      "▲▲▲",
+      "◇◇◇"
+     ],
+     "pts": "50000",
+     "exp": "Tiga aturan sekaligus. Bentuk berputar ▲ ● ■ ◆ setiap empat suku. Warna berpola hitam, hitam, putih (periode 3). Jumlah bentuk naik satu setiap satu putaran bentuk. Suku ke-8: bentuk ◆, warna hitam (suku ke-8 berada pada posisi ke-2 dalam periode warna), jumlah 2."
+    },
+    {
+     "aspek": "Figural Serial",
+     "q": "Tentukan pasangan panah berikutnya pada pola berikut:\n↑ ↓   |   ↘ →   |   ← ↑   |   ↗ ←   |   ↓ ↓   |   ?",
+     "opts": [
+      "↘ ↘",
+      "↖ ↖",
+      "↖ →",
+      "↓ ↘",
+      "↙ →"
+     ],
+     "pts": "00500",
+     "exp": "Panah pertama berputar 135 derajat searah jarum jam tiap langkah. Panah kedua berputar 90 derajat berlawanan arah jarum jam tiap langkah. Pada langkah ke-6: panah pertama menunjuk ↖ dan panah kedua →."
+    },
+    {
+     "aspek": "Figural Serial",
+     "q": "Setiap gambar berupa kotak 3 x 3 (tiga baris dipisahkan tanda /, dibaca dari kiri atas ke kanan bawah). Tentukan gambar berikutnya pada pola:\n□□□/□■□/□■□   |   □□□/□□■/□□■   |   □□□/■□□/□□□   |   □■□/□□□/□■□   |   ?\n\n(■ = kotak hitam, □ = kotak putih)",
+     "opts": [
+      "□□■/□■□/□□□",
+      "□■□/□□□/□■□",
+      "□□□/□□□/■□□",
+      "■□□/□□□/□□□",
+      "□□■/□□□/□□■"
+     ],
+     "pts": "00005",
+     "exp": "Ada dua kotak hitam yang bergerak. Kotak pertama pindah 4 posisi ke depan tiap langkah (modulo 9), kotak kedua mundur 2 posisi tiap langkah (modulo 9). Pada langkah ke-5, posisi hitam adalah 2 dan 8 (mulai hitungan dari 0)."
+    },
+    {
+     "aspek": "Analogi Gambar",
+     "q": "▲▲▲▲   :   □□□   =   ●●●●   :   ?\n\n(Hitam = bentuk terisi, putih = bentuk kosong. Contoh: ▲ hitam, △ putih.)",
+     "opts": [
+      "▲▲▲",
+      "△△△△",
+      "△△△",
+      "□□□",
+      "■■■"
+     ],
+     "pts": "00500",
+     "exp": "Hubungan: bentuk bergeser ▲ menjadi ■ (urutan ▲ -> ■ -> ● -> ▲), warna dibalik, jumlah berkurang satu. ● hitam empat menjadi ▲ putih tiga, yaitu △△△."
+    },
+    {
+     "aspek": "Analogi Gambar",
+     "q": "→↑↓   :   ←→↓   =   ←↓↑   :   ?",
+     "opts": [
+      "↑←→",
+      "→↑←",
+      "→←↑",
+      "←↑→",
+      "↑↓→"
+     ],
+     "pts": "00500",
+     "exp": "Transformasi: urutan panah dibalik, lalu setiap panah diputar 90 derajat searah jarum jam. Contoh: →↑↓ dibalik menjadi ↓↑→, diputar menjadi ←→↓. Untuk ←↓↑: dibalik ↑↓←, diputar →←↑."
+    },
+    {
+     "aspek": "Penalaran Matriks",
+     "q": "Tentukan gambar yang hilang pada matriks 3 x 3 berikut:\n▲   ■   ●\n●●   △△   ■■\n■■■   ●●●   ?",
+     "opts": [
+      "▲▲▲",
+      "□□□",
+      "■■■",
+      "○○○",
+      "▲▲"
+     ],
+     "pts": "50000",
+     "exp": "Tiga aturan: (1) bentuk mengikuti indeks (baris + 2 x kolom) modulo 3 pada urutan ▲ ● ■ (indeks dihitung dari 0), sehingga setiap baris dan kolom memuat tiap bentuk satu kali; (2) jumlah bentuk sama dengan nomor baris (1, 2, 3); (3) warna hitam bila hasil kali indeks baris dan kolom (dari 0) genap, putih bila ganjil. Kotak (3,3): indeks baris 2 dan kolom 2 menghasilkan (2 + 4) mod 3 = 0 yaitu ▲, hitam karena 2 x 2 = 4 genap, berjumlah 3."
+    },
+    {
+     "aspek": "Penalaran Matriks",
+     "q": "Tentukan angka yang hilang pada matriks berikut (operasi dilakukan pada unsur tiap baris):\nBaris 1:   4    3    5\nBaris 2:   5    2    3\nBaris 3:   7    4    ?",
+     "opts": [
+      "21",
+      "17",
+      "18",
+      "15",
+      "16"
+     ],
+     "pts": "05000",
+     "exp": "Pola tiap baris: kolom 3 = (kolom 1 x kolom 2) - (kolom 1 + kolom 2). Baris 1: 12 - 7 = 5. Baris 2: 10 - 7 = 3. Baris 3: 28 - 11 = 17."
+    },
+    {
+     "aspek": "Penalaran Matriks",
+     "q": "Tentukan angka yang hilang pada matriks berikut:\nBaris 1:   3    4    7\nBaris 2:   2    5    9\nBaris 3:   6    1    ?",
+     "opts": [
+      "19",
+      "25",
+      "21",
+      "7",
+      "13"
+     ],
+     "pts": "50000",
+     "exp": "Pola: kolom 3 = (kolom 1 x nomor baris) + kolom 2. Baris 1: 3 x 1 + 4 = 7. Baris 2: 2 x 2 + 5 = 9. Baris 3: 6 x 3 + 1 = 19."
+    },
+    {
+     "aspek": "Penalaran Matriks",
+     "q": "Tentukan huruf yang hilang pada matriks 3 x 3 berikut:\nA   C   E\nD   F   H\nG   I   ?",
+     "opts": [
+      "M",
+      "J",
+      "K",
+      "I",
+      "L"
+     ],
+     "pts": "00500",
+     "exp": "Dari kiri ke kanan huruf maju 2, dari atas ke bawah huruf maju 3. Kotak (3,3): H maju 3 menjadi K, dan I maju 2 juga menjadi K."
+    }
+   ]
+  },
+  {
+   "id": "skb",
+   "label": "SKB",
+   "budgetSec": 4200,
+   "pass": null,
+   "target": 220,
+   "max": 275,
+   "tip": "Pelajari ulang konsep topik terlemah dari sumber resmi BPS, lalu ulangi soal yang salah.",
+   "items": [
+    {
+     "aspek": "1 Statistik Dasar",
+     "q": "Dua metode intervensi diuji pada dua tipe wilayah. Wilayah I: metode A berhasil 81 dari 87 kasus, metode B 234 dari 270 kasus. Wilayah II: metode A berhasil 192 dari 263 kasus, metode B 55 dari 80 kasus. Pernyataan yang paling tepat mengenai tingkat keberhasilan gabungan dan kesimpulannya adalah...",
+     "opts": [
+      "A 78,0% dan B 82,6%; B unggul secara gabungan, tetapi A unggul di kedua wilayah (paradoks Simpson), sehingga perbandingan harus dilakukan per wilayah",
+      "A 78,0% dan B 82,6%; B terbukti lebih baik karena angka gabungannya lebih tinggi",
+      "A 83,1% dan B 77,7%; A unggul karena rata-rata sederhana tingkat keberhasilan per wilayah lebih tinggi",
+      "A 78,0% dan B 82,6%; selisih terjadi karena kesalahan penarikan sampel",
+      "A 78,0% dan B 82,6%; kedua metode setara karena selisihnya kecil"
+     ],
+     "pts": "50000",
+     "exp": "Gabungan: A = 273/350 = 78,0%; B = 289/350 = 82,6%. Per wilayah: I (A 93,1% vs B 86,7%) dan II (A 73,0% vs B 68,8%), A lebih tinggi di keduanya. Arah berbalik karena komposisi kasus berbeda (A banyak ditangani di wilayah II yang lebih sulit). Ini paradoks Simpson: variabel pengganggu (tipe wilayah) harus dikendalikan."
+    },
+    {
+     "aspek": "1 Statistik Dasar",
+     "q": "Sebuah survei rumah tangga menjalankan lima kegiatan: (1) menentukan ukuran sampel dan rancangan penarikan sampel; (2) memilih rumah tangga sampel dari kerangka sampel dan menyiapkan penugasan petugas; (3) menghitung bobot dan pengendalian nonrespons; (4) menyusun tabel dan menjelaskan tren antarwilayah; (5) mengkaji response rate dan biaya untuk perbaikan siklus berikutnya. Pemetaan fase GSBPM yang tepat untuk kelima kegiatan berturut-turut adalah...",
+     "opts": [
+      "Design, Design, Process, Analyse, Evaluate",
+      "Design, Collect, Analyse, Disseminate, Evaluate",
+      "Design, Collect, Process, Analyse, Evaluate",
+      "Build, Collect, Process, Analyse, Evaluate",
+      "Design, Collect, Process, Analyse, Disseminate"
+     ],
+     "pts": "00500",
+     "exp": "Rancangan sampel termasuk Design (2.4). Menarik sampel dari kerangka dan menyiapkan pengumpulan termasuk Collect (4.1 dan 4.2). Perhitungan bobot termasuk Process (5.6). Tabel dan penjelasan tren termasuk Analyse. Kajian pascasurvei adalah Evaluate (fase 8), bukan Disseminate."
+    },
+    {
+     "aspek": "1 Statistik Dasar",
+     "q": "Distribusi frekuensi umur 50 pekerja: 10-19 (4 orang), 20-29 (10), 30-39 (16), 40-49 (14), 50-59 (6). Gunakan batas kelas nyata (9,5; 19,5; dan seterusnya) dan titik tengah kelas. Nilai mean dan median hasil interpolasi adalah...",
+     "opts": [
+      "Mean 36,10 dan median 34,50",
+      "Mean 34,50 dan median 36,38",
+      "Mean 36,10 dan median 35,00",
+      "Mean 37,00 dan median 36,38",
+      "Mean 36,10 dan median 36,38"
+     ],
+     "pts": "00005",
+     "exp": "Mean = sum(f x titik tengah)/n = (58 + 245 + 552 + 623 + 327)/50 = 1.805/50 = 36,10. Median: n/2 = 25 jatuh di kelas 30-39 (frekuensi kumulatif sebelumnya 14): 29,5 + (25 - 14)/16 x 10 = 36,375, dibulatkan 36,38."
+    },
+    {
+     "aspek": "1 Statistik Dasar",
+     "q": "Seleksi menggabungkan dua tes. Tes 1 memiliki rata-rata 70 dan simpangan baku 8; tes 2 memiliki rata-rata 50 dan simpangan baku 20. Skor peserta P (86; 62), Q (78; 92), dan R (94; 70). Peserta terbaik berdasarkan jumlah skor baku (z) dan nilainya adalah...",
+     "opts": [
+      "Q dengan jumlah z = 3,1",
+      "R dengan jumlah z = 4,0",
+      "Q dengan jumlah nilai mentah 170",
+      "R dengan jumlah nilai mentah 164",
+      "P dengan jumlah z = 2,6"
+     ],
+     "pts": "05000",
+     "exp": "z tes 1: P = 2,0; Q = 1,0; R = 3,0. z tes 2: P = 0,6; Q = 2,1; R = 1,0. Jumlah z: P = 2,6; Q = 3,1; R = 4,0. R terbaik. Jumlah nilai mentah (P 148, Q 170, R 164) menyesatkan karena tes 2 berskala sebaran lebih besar."
+    },
+    {
+     "aspek": "1 Statistik Dasar",
+     "q": "Peubah x memiliki rata-rata 40 dan simpangan baku 6. Peubah y = 3x - 20. Koefisien variasi y dan perbandingannya dengan koefisien variasi x adalah...",
+     "opts": [
+      "CV y = 15,0%, tidak berubah karena y transformasi linear dari x",
+      "CV y = 45,0%, tiga kali CV x",
+      "CV y = 18,0%, sama dengan CV x",
+      "CV y = 18,0%, naik 3,0 poin persen dari CV x (15,0%)",
+      "CV y = 9,0%, turun dari CV x"
+     ],
+     "pts": "00050",
+     "exp": "Rata-rata y = 3 x 40 - 20 = 100; simpangan baku y = 3 x 6 = 18 (konstanta penggeser tidak mengubah sebaran). CV y = 18/100 = 18,0%, sedangkan CV x = 6/40 = 15,0%. CV tidak invarian terhadap pergeseran."
+    },
+    {
+     "aspek": "2 Probabilitas",
+     "q": "Tiga lini produksi menghasilkan 50%, 30%, dan 20% produk dengan tingkat cacat berturut-turut 2%, 3%, dan 5%. Sebuah produk dipilih acak dan ternyata cacat. Peluang produk itu berasal dari lini 3 adalah...",
+     "opts": [
+      "34,5%",
+      "20,0%",
+      "50,0%",
+      "2,9%",
+      "1,0%"
+     ],
+     "pts": "50000",
+     "exp": "P(cacat) = 0,5x0,02 + 0,3x0,03 + 0,2x0,05 = 0,029. P(lini 3 | cacat) = 0,01/0,029 = 0,345. Peluang prior 20% naik karena lini 3 paling banyak cacat."
+    },
+    {
+     "aspek": "2 Probabilitas",
+     "q": "Peluang sebuah rumah tangga sampel menolak wawancara adalah 0,3 dan antarrumah tangga independen. Dari 8 rumah tangga yang didatangi satu petugas, peluang paling sedikit 2 rumah tangga menolak adalah...",
+     "opts": [
+      "0,296",
+      "0,552",
+      "0,745",
+      "0,942",
+      "0,448"
+     ],
+     "pts": "00500",
+     "exp": "P(X >= 2) = 1 - P(0) - P(1) = 1 - 0,7^8 - 8 x 0,3 x 0,7^7 = 1 - 0,0576 - 0,1977 = 0,745."
+    },
+    {
+     "aspek": "2 Probabilitas",
+     "q": "Rata-rata kedatangan pengunjung layanan data 4 orang per jam (proses Poisson). Peluang dalam 30 menit terdapat paling sedikit 2 pengunjung adalah...",
+     "opts": [
+      "0,271",
+      "0,908",
+      "0,677",
+      "0,865",
+      "0,594"
+     ],
+     "pts": "00005",
+     "exp": "Untuk 30 menit lambda = 2. P(X >= 2) = 1 - e^-2 (1 + 2) = 1 - 3e^-2 = 0,594. Memakai lambda = 4 tanpa menyesuaikan jendela waktu adalah kesalahan umum."
+    },
+    {
+     "aspek": "2 Probabilitas",
+     "q": "Berat bayi baru lahir dalam suatu populasi berdistribusi normal dengan rata-rata 60 dan simpangan baku 8 (satuan terstandar). Peluang berat berada di antara 52 dan 72 adalah sekitar...",
+     "opts": [
+      "0,933",
+      "0,775",
+      "0,683",
+      "0,841",
+      "0,067"
+     ],
+     "pts": "05000",
+     "exp": "z batas bawah = (52 - 60)/8 = -1; z batas atas = (72 - 60)/8 = 1,5. Peluang = Phi(1,5) - Phi(-1) = 0,9332 - 0,1587 = 0,774."
+    },
+    {
+     "aspek": "2 Probabilitas",
+     "q": "X dan Y saling bebas dengan E(X) = 10, Var(X) = 4, E(Y) = 5, dan Var(Y) = 9. Untuk W = 3X - 2Y + 7, nilai E(W) dan Var(W) adalah...",
+     "opts": [
+      "E(W) = 27 dan Var(W) = 13",
+      "E(W) = 27 dan Var(W) = 0",
+      "E(W) = 47 dan Var(W) = 72",
+      "E(W) = 27 dan Var(W) = 72",
+      "E(W) = 27 dan Var(W) = 79"
+     ],
+     "pts": "00050",
+     "exp": "E(W) = 3x10 - 2x5 + 7 = 27. Karena bebas, Var(W) = 3^2 x 4 + (-2)^2 x 9 = 36 + 36 = 72; tanda minus tidak menjadi pengurang ragam dan konstanta 7 tidak berpengaruh."
+    },
+    {
+     "aspek": "3 Konsep & Metadata",
+     "q": "Dua belas usaha hasil pencacahan dikodekan dalam KBLI 5 digit: 46201, 47111, 10711, 47721, 56101, 46321, 45201, 47191, 10721, 47812, 56301, 45403. Kategori G (perdagangan besar dan eceran, reparasi kendaraan) mencakup golongan pokok 45 sampai 47, sedangkan golongan pokok 47 adalah perdagangan eceran. Persentase usaha pada kategori G dan pada golongan pokok 47 adalah...",
+     "opts": [
+      "Kategori G 66,7% dan golongan pokok 47 sebesar 33,3%",
+      "Kategori G 50,0% dan golongan pokok 47 sebesar 33,3%",
+      "Kategori G 66,7% dan golongan pokok 47 sebesar 66,7%",
+      "Kategori G 83,3% dan golongan pokok 47 sebesar 41,7%",
+      "Kategori G 58,3% dan golongan pokok 47 sebesar 25,0%"
+     ],
+     "pts": "50000",
+     "exp": "Dua digit pertama menunjukkan golongan pokok. Berawalan 45: 2 usaha; 46: 2 usaha; 47: 4 usaha, sehingga kategori G = 8/12 = 66,7% dan golongan pokok 47 = 4/12 = 33,3%. Kode 10 (industri makanan) dan 56 (penyediaan makan minum) tidak termasuk G."
+    },
+    {
+     "aspek": "3 Konsep & Metadata",
+     "q": "Dua pengode memberi kode 'sektor formal' atau 'informal' pada 200 usaha. Keduanya sepakat formal pada 60 usaha dan sepakat informal pada 115 usaha; pengode 1 formal dan pengode 2 informal pada 15 usaha, kebalikannya pada 10 usaha. Persentase kesepakatan dan koefisien kappa Cohen adalah...",
+     "opts": [
+      "Kesepakatan 87,5% dan kappa 0,88",
+      "Kesepakatan 87,5% dan kappa 0,75",
+      "Kesepakatan 87,5% dan kappa 0,73",
+      "Kesepakatan 87,5% dan kappa 0,34",
+      "Kesepakatan 85,0% dan kappa 0,73"
+     ],
+     "pts": "00500",
+     "exp": "Kesepakatan po = (60 + 115)/200 = 0,875. Kesepakatan kebetulan pe = (75x70 + 125x130)/200^2 = 0,5375. Kappa = (0,875 - 0,5375)/(1 - 0,5375) = 0,73. Kappa mengoreksi kesepakatan karena kebetulan."
+    },
+    {
+     "aspek": "3 Konsep & Metadata",
+     "q": "Lembaga A mendefinisikan bekerja sebagai minimal 1 jam seminggu, lembaga B minimal 15 jam seminggu. Dari 1.000 orang usia kerja: 240 orang 0 jam, 130 orang 1-14 jam, 210 orang 15-34 jam, dan 420 orang 35 jam atau lebih. Persentase pekerja menurut A dan B serta selisih keduanya adalah...",
+     "opts": [
+      "A 76,0%, B 42,0%, selisih 34,0 poin persen",
+      "A 63,0%, B 76,0%, selisih 13,0 poin persen",
+      "A 13,0%, B 63,0%, selisih 50,0 poin persen",
+      "A 76,0%, B 63,0%, selisih relatif 17,1% terhadap A",
+      "A 76,0%, B 63,0%, selisih 13,0 poin persen"
+     ],
+     "pts": "00005",
+     "exp": "A: (1000 - 240)/1000 = 76,0%. B: (210 + 420)/1000 = 63,0%. Selisih 13,0 poin persen berasal dari kelompok 1-14 jam (130 orang). Selisih definisi harus dijembatani sebelum membandingkan angka antarlembaga."
+    },
+    {
+     "aspek": "3 Konsep & Metadata",
+     "q": "Sebuah kubus data inflasi memuat nilai 'inflasi tahunan = 2,8' untuk komoditas beras, provinsi Jawa Tengah, bulan November 2026, dengan catatan 'angka sementara' dan satuan 'persen'. Pada model SDMX, klasifikasi yang tepat adalah...",
+     "opts": [
+      "Dimensi: nilai inflasi dan satuan; ukuran: komoditas; atribut: provinsi dan bulan",
+      "Dimensi: komoditas, provinsi, bulan; ukuran: nilai inflasi; atribut: status sementara dan satuan",
+      "Dimensi: provinsi saja; ukuran: komoditas dan bulan; atribut: nilai inflasi",
+      "Dimensi: status sementara; ukuran: provinsi; atribut: komoditas, bulan, dan satuan",
+      "Dimensi: nilai inflasi, komoditas, provinsi, dan bulan; atribut: tidak ada"
+     ],
+     "pts": "05000",
+     "exp": "Dimensi mengidentifikasi sel data (komoditas, provinsi, periode waktu). Ukuran (measure) adalah nilai yang diamati (inflasi). Atribut memberi keterangan tentang observasi (status sementara, satuan) tetapi tidak mengidentifikasinya."
+    },
+    {
+     "aspek": "3 Konsep & Metadata",
+     "q": "Survei rumah tangga menanyakan status sekolah setiap anak usia 7-12 tahun untuk menyusun angka partisipasi sekolah per kecamatan yang diterbitkan dalam publikasi. Unit observasi, unit analisis, dan unit penarikan sampel yang paling tepat berturut-turut adalah...",
+     "opts": [
+      "Rumah tangga; anak; kecamatan",
+      "Kecamatan; anak; rumah tangga",
+      "Anak; anak; kecamatan",
+      "Anak usia 7-12 tahun; kecamatan; rumah tangga (atau blok sensus pada tahap awal)",
+      "Rumah tangga; rumah tangga; blok sensus"
+     ],
+     "pts": "00050",
+     "exp": "Unit observasi adalah entitas yang diukur (anak). Unit analisis adalah entitas yang dilaporkan hasilnya (kecamatan). Unit penarikan sampel adalah unit yang dipilih dalam desain (rumah tangga, di dalam blok sensus pada tahap sebelumnya)."
+    },
+    {
+     "aspek": "4 Kuesioner & Sampling",
+     "q": "Survei rata-rata pengeluaran dengan simpangan baku dugaan 15, margin of error 2, tingkat kepercayaan 95% (z = 1,96), design effect 1,5, dan perkiraan response rate 80%. Ukuran sampel yang harus dipilih (pembulatan ke atas dilakukan di akhir perhitungan) adalah...",
+     "opts": [
+      "406",
+      "217",
+      "325",
+      "271",
+      "260"
+     ],
+     "pts": "50000",
+     "exp": "n0 = (1,96 x 15/2)^2 = 216,09. Dikali design effect 1,5 = 324,1, lalu dibagi response rate 0,8 = 405,2, dibulatkan ke atas menjadi 406. Urutan kebutuhan: sampel dasar, koreksi desain, koreksi nonrespons."
+    },
+    {
+     "aspek": "4 Kuesioner & Sampling",
+     "q": "Populasi 10.000 unit dibagi tiga strata: N = 5.000, 3.000, 2.000. Sampel acak sederhana per strata: n = 20, 30, 50 dengan rata-rata 40, 55, 80 dan ragam sampel 100, 225, 400. Estimasi rata-rata populasi dan galat baku estimator terstratifikasi (dengan koreksi populasi terhingga) adalah...",
+     "opts": [
+      "Rata-rata 64,5; galat baku 1,70",
+      "Rata-rata 52,5; galat baku 1,70",
+      "Rata-rata 52,5; galat baku 1,49",
+      "Rata-rata 52,5; galat baku 2,23",
+      "Rata-rata 64,5; galat baku 1,49"
+     ],
+     "pts": "00500",
+     "exp": "Rata-rata terbobot = 0,5x40 + 0,3x55 + 0,2x80 = 52,5 (rata-rata tak terbobot 64,5 bias karena strata 3 disampel berlebih). Var = 0,25x0,996x100/20 + 0,09x0,99x225/30 + 0,04x0,975x400/50 = 2,225; galat baku = 1,49. Memakai ragam gabungan tidak sesuai desain berstrata."
+    },
+    {
+     "aspek": "4 Kuesioner & Sampling",
+     "q": "Pemilihan 30 desa dengan peluang sebanding ukuran (PPS) dari total 24.000 rumah tangga, lalu 10 rumah tangga dipilih acak per desa terpilih. Sebuah desa memiliki 1.200 rumah tangga. Bobot desain setiap rumah tangga di desa tersebut adalah...",
+     "opts": [
+      "80",
+      "60",
+      "150",
+      "240",
+      "120"
+     ],
+     "pts": "00005",
+     "exp": "Peluang desa = 30 x 1.200/24.000 = 1,5 > 1, sehingga desa dipilih pasti (certainty selection, peluang = 1). Peluang rumah tangga = 1 x 10/1.200; bobot = 120. Desa dengan 600 rumah tangga berpeluang 0,75 x 10/600 sehingga bobotnya 80 (self-weighting hanya bila tidak ada certainty selection)."
+    },
+    {
+     "aspek": "4 Kuesioner & Sampling",
+     "q": "Survei klaster dengan 900 responden menaksir proporsi pengguna layanan sebesar 0,40. Design effect 2,0. Margin of error 95% (z = 1,96) yang benar adalah...",
+     "opts": [
+      "3,2 poin persen",
+      "4,5 poin persen",
+      "2,3 poin persen",
+      "6,4 poin persen",
+      "1,6 poin persen"
+     ],
+     "pts": "05000",
+     "exp": "Galat baku = sqrt(0,4 x 0,6/900 x 2) = 0,0231. Margin of error = 1,96 x 0,0231 = 4,5 poin persen. Tanpa design effect hanya 3,2; mengalikan margin dengan 2 (6,4) keliru karena deff memengaruhi ragam, bukan galat baku langsung."
+    },
+    {
+     "aspek": "4 Kuesioner & Sampling",
+     "q": "Skala sikap lima butir menghasilkan jumlah ragam masing-masing butir 8,0 dan ragam skor total 25,0. Koefisien reliabilitas Cronbach alpha adalah...",
+     "opts": [
+      "0,68",
+      "0,32",
+      "0,40",
+      "0,85",
+      "1,25"
+     ],
+     "pts": "00050",
+     "exp": "alpha = k/(k-1) x (1 - jumlah ragam butir/ragam total) = 5/4 x (1 - 8/25) = 1,25 x 0,68 = 0,85. Nilai di atas 0,7 umumnya dianggap reliabel."
+    },
+    {
+     "aspek": "5 Pengumpulan Data",
+     "q": "Sampel 2.000 unit: 1.200 selesai, 150 menolak, 150 tidak dapat dikontak, 100 ineligible, dan 400 tidak diketahui status eligibilitasnya. Response rate dihitung dengan penyebut = unit eligible + e x unit tidak diketahui, dengan e = proporsi eligible di antara unit yang statusnya diketahui. Hasilnya adalah...",
+     "opts": [
+      "64,0%",
+      "60,0%",
+      "80,0%",
+      "63,2%",
+      "75,0%"
+     ],
+     "pts": "50000",
+     "exp": "Status diketahui: 1.600 unit, eligible 1.500, sehingga e = 0,9375. Penyebut = 1.500 + 0,9375 x 400 = 1.875. Response rate = 1.200/1.875 = 64,0%. Membagi dengan seluruh sampel (60,0%) menganggap semua unit tak diketahui eligible; mengabaikannya (80,0%) menganggap semuanya ineligible."
+    },
+    {
+     "aspek": "5 Pengumpulan Data",
+     "q": "Strategi mixed-mode: 5.000 unit diundang lewat CAWI (biaya Rp10.000 per unit diundang, response rate 30%). Unit yang tidak merespons didatangi lewat CAPI (biaya Rp120.000 per unit didatangi, response rate 85%). Biaya rata-rata per responden lengkap adalah sekitar...",
+     "opts": [
+      "Rp94 ribu",
+      "Rp134 ribu",
+      "Rp105 ribu",
+      "Rp141 ribu",
+      "Rp33 ribu"
+     ],
+     "pts": "00500",
+     "exp": "CAWI menghasilkan 1.500 responden; sisa 3.500 unit didatangi CAPI menghasilkan 2.975. Biaya total = 5.000 x 10.000 + 3.500 x 120.000 = Rp470 juta. Responden lengkap = 4.475, jadi biaya per responden = Rp105 ribu (Rp94 ribu hanya membagi dengan jumlah sampel, bukan responden)."
+    },
+    {
+     "aspek": "5 Pengumpulan Data",
+     "q": "Setiap pewawancara menangani 40 responden dan korelasi intrapewawancara (interviewer) sebesar 0,015. Faktor pembesaran galat baku akibat efek pewawancara adalah...",
+     "opts": [
+      "1,58",
+      "1,01",
+      "0,79",
+      "1,41",
+      "1,26"
+     ],
+     "pts": "00005",
+     "exp": "Design effect pewawancara = 1 + (40 - 1) x 0,015 = 1,585. Faktor pembesaran galat baku adalah akar dari deff = 1,26. Angka 1,59 adalah pembesaran ragam, bukan galat baku."
+    },
+    {
+     "aspek": "5 Pengumpulan Data",
+     "q": "Dari 120 responden yang diwawancarai ulang, 18 memberikan jawaban berbeda pada variabel kunci. Toleransi mutu lapangan adalah tingkat selisih tidak lebih dari 10%. Kesimpulan yang paling tepat dengan selang kepercayaan 95% (pendekatan normal) adalah...",
+     "opts": [
+      "Selang 8,6%-21,4%; titik taksiran 15% lebih dari 10% sehingga terbukti melebihi toleransi",
+      "Selang 8,6%-21,4% mencakup 10%, sehingga belum dapat disimpulkan bahwa tingkat selisih melebihi atau di bawah toleransi",
+      "Selang 11,7%-18,3%; seluruh selang di atas 10% sehingga terbukti melebihi toleransi",
+      "Selang 6,1%-23,9%; mencakup 10% sehingga mutu terbukti memenuhi toleransi",
+      "Selang 14,4%-15,6%; mutu belum memenuhi toleransi"
+     ],
+     "pts": "05000",
+     "exp": "p = 18/120 = 0,15; galat baku = sqrt(0,15 x 0,85/120) = 0,0326; selang 95% = 0,15 +/- 0,0639 = 8,6% sampai 21,4%. Karena 10% berada dalam selang, data belum cukup untuk menyatakan mutu melampaui atau memenuhi toleransi; ukuran re-interview perlu ditambah."
+    },
+    {
+     "aspek": "5 Pengumpulan Data",
+     "q": "Register administrasi memuat 48.000 unit dan kerangka survei memuat 50.000 unit. Setelah pemadanan, 42.000 unit ditemukan di keduanya. Dengan asumsi dua sistem saling bebas dan populasi tertutup, taksiran total unit populasi (Lincoln-Petersen) adalah...",
+     "opts": [
+      "56.000",
+      "98.000",
+      "42.000",
+      "57.143",
+      "50.000"
+     ],
+     "pts": "00050",
+     "exp": "N = n1 x n2 / m = 48.000 x 50.000 / 42.000 = 57.143. Gabungan terdaftar hanya 56.000 sehingga ada sekitar 1.143 unit yang tidak tercakup kedua sumber."
+    },
+    {
+     "aspek": "6 Pengolahan Data",
+     "q": "Pangsa penduduk menurut kelompok umur: 30%, 45%, 25%. Sampel 500 orang terdiri atas 150, 200, 150 orang pada kelompok tersebut. Proporsi pengguna internet pada kelompok berturut-turut 80%, 60%, 30%. Estimasi proporsi pengguna internet setelah pasca-stratifikasi adalah...",
+     "opts": [
+      "58,5%",
+      "57,0%",
+      "56,7%",
+      "55,3%",
+      "62,0%"
+     ],
+     "pts": "50000",
+     "exp": "Estimasi pasca-stratifikasi = 0,30 x 80% + 0,45 x 60% + 0,25 x 30% = 58,5%. Rata-rata tak terbobot 57,0% bias karena kelompok umur 2 kurang terwakili dan kelompok 3 berlebih. Bobot kelompok: 1,000; 1,125; 0,833."
+    },
+    {
+     "aspek": "6 Pengolahan Data",
+     "q": "Pada 8 unit teramati, jumlah nilai output (Y) = 480 dan jumlah nilai input (X) = 400. Dua unit lain tidak melaporkan Y, dengan X = 150 dan 90. Dengan imputasi rasio (Y = R x X, R dari unit teramati), total Y setelah imputasi untuk 10 unit adalah...",
+     "opts": [
+      "600",
+      "288",
+      "768",
+      "720",
+      "960"
+     ],
+     "pts": "00500",
+     "exp": "R = 480/400 = 1,2. Imputasi: 1,2 x 150 = 180 dan 1,2 x 90 = 108. Total = 480 + 180 + 108 = 768. Imputasi rata-rata (60 per unit) memberi total 600 dan mengabaikan informasi X."
+    },
+    {
+     "aspek": "6 Pengolahan Data",
+     "q": "Data biaya: 12, 14, 15, 15, 16, 18, 45. Banyaknya observasi yang ditandai outlier menurut kriteria |z| > 3 (rata-rata dan simpangan baku sampel) dan menurut kriteria z termodifikasi |0,6745 x (x - median)/MAD| > 3,5 berturut-turut adalah...",
+     "opts": [
+      "1 dan 1; keduanya sama karena 45 jelas jauh dari data lain",
+      "1 dan 0; z klasik lebih sensitif daripada MAD",
+      "0 dan 0; tidak ada outlier karena semua data positif",
+      "2 dan 1; nilai 12 dan 45 sama-sama ekstrem",
+      "0 dan 1; outlier menaikkan rata-rata dan simpangan baku sehingga menutupi dirinya sendiri (masking)"
+     ],
+     "pts": "00005",
+     "exp": "Rata-rata = 19,29; simpangan baku sampel = 11,49; z untuk 45 = 2,24 (< 3) sehingga tidak ditandai. Median = 15, MAD = 1; z termodifikasi untuk 45 = 0,6745 x 30/1 = 20,2 (> 3,5) sehingga ditandai. Median dan MAD tahan terhadap outlier."
+    },
+    {
+     "aspek": "6 Pengolahan Data",
+     "q": "Tabel sampel jenis kelamin (baris: laki-laki, perempuan) x daerah (kolom: kota, desa) berisi [[30, 20], [20, 30]]. Total target populasi (skala 100): laki-laki 60 dan perempuan 40; kota 50 dan desa 50. Satu putaran raking dilakukan: penyesuaian baris lebih dulu, lalu kolom. Faktor bobot akhir sel laki-laki di kota adalah...",
+     "opts": [
+      "1,200",
+      "1,154",
+      "0,962",
+      "1,250",
+      "1,000"
+     ],
+     "pts": "05000",
+     "exp": "Penyesuaian baris: laki-laki 60/50 = 1,2, perempuan 0,8. Sel menjadi [[36, 24], [16, 24]] sehingga total kolom 52 dan 48. Penyesuaian kolom: kota 50/52 = 0,9615. Bobot sel laki-laki kota = 1,2 x 0,9615 = 1,154. Raking diulang sampai marginal konvergen."
+    },
+    {
+     "aspek": "6 Pengolahan Data",
+     "q": "Digit pertama 500 nilai transaksi: digit 1 = 190, digit 2 = 70, digit 3 = 55, digit 4-9 = 185. Menurut hukum Benford, peluang digit pertama adalah log10(1 + 1/d), sehingga peluang kelompok 4-9 sama dengan 1 - (peluang digit 1, 2, 3). Uji kecocokan chi-kuadrat pada taraf 5% (nilai kritis dengan db = 3 adalah 7,81) menghasilkan...",
+     "opts": [
+      "Chi-kuadrat sekitar 15,9 dengan db = 3; lebih kecil dari nilai kritis sehingga data sesuai Benford",
+      "Chi-kuadrat sekitar 126,0 dengan db = 3; lebih besar dari 7,81 sehingga distribusi digit menyimpang dari Benford",
+      "Chi-kuadrat sekitar 14,9 dengan db = 3; lebih besar dari 7,81 sehingga distribusi digit menyimpang dari Benford",
+      "Chi-kuadrat sekitar 15,9 dengan db = 3; lebih besar dari 7,81 sehingga distribusi digit menyimpang dari Benford dan data perlu ditelusuri",
+      "Chi-kuadrat sekitar 15,9 dengan db = 4; lebih besar dari 7,81 sehingga distribusi digit menyimpang dari Benford"
+     ],
+     "pts": "00050",
+     "exp": "Peluang Benford: 0,301; 0,176; 0,125; 0,398, sehingga frekuensi harapan 150,5; 88,0; 62,5; 199,0. Chi-kuadrat = 10,37 + 3,68 + 0,90 + 0,98 = 15,9 > 7,81 (db = 4 kategori - 1 = 3), maka tolak H0. Penyimpangan adalah sinyal untuk ditelusuri, belum bukti kesalahan."
+    },
+    {
+     "aspek": "7 Inferensi",
+     "q": "Tiga metode pelatihan petugas dibandingkan, masing-masing diuji pada 8 petugas. Ringkasan ANOVA: jumlah kuadrat antarkelompok (SSB) = 48 dan jumlah kuadrat dalam kelompok (SSW) = 126. Nilai kritis F(0,05; 2, 21) = 3,47. Statistik uji dan keputusan yang benar adalah...",
+     "opts": [
+      "F = 0,25; H0 gagal ditolak karena F hitung lebih kecil dari 3,47",
+      "F = 8,00; H0 ditolak karena F hitung jauh melebihi 3,47",
+      "F = 4,00; H0 ditolak karena F hitung lebih besar dari 3,47",
+      "F = 0,38; H0 gagal ditolak karena F hitung lebih kecil dari 3,47",
+      "F = 4,00; H0 gagal ditolak karena ANOVA tidak dapat dipakai pada kelompok berukuran sama"
+     ],
+     "pts": "00500",
+     "exp": "db antar = 3 - 1 = 2 dan db dalam = 24 - 3 = 21. MSB = 48/2 = 24 dan MSW = 126/21 = 6. F = 24/6 = 4,00 > 3,47 sehingga H0 (rata-rata ketiga metode sama) ditolak. Kesalahan umum: membagi SSB dengan SSW (0,38) atau memakai SSB/MSW (8,00)."
+    },
+    {
+     "aspek": "7 Inferensi",
+     "q": "Dari 400 rumah tangga sampel acak sederhana, 40% memiliki akses internet. Selang kepercayaan 95% untuk proporsi populasi (z = 1,96) dan tafsir yang benar adalah...",
+     "opts": [
+      "35,2% sampai 44,8%; bila survei diulang banyak kali, sekitar 95% selang yang dibangun dengan cara ini memuat proporsi populasi yang sebenarnya",
+      "35,2% sampai 44,8%; peluang proporsi populasi berada dalam selang ini tepat 95% untuk satu selang yang sudah dihitung",
+      "30,4% sampai 49,6%; 95% rumah tangga berada di selang ini",
+      "38,0% sampai 42,0%; selang ini memuat 95% nilai sampel",
+      "37,6% sampai 42,4%; selang tersebut menjamin proporsi populasi tepat 40%"
+     ],
+     "pts": "50000",
+     "exp": "SE = sqrt(0,4 x 0,6 / 400) = 0,0245. Batas = 0,40 +/- 1,96 x 0,0245 = 0,352 sampai 0,448. Tafsir frekuentis: 95% adalah tingkat keberhasilan prosedur dalam pengulangan, bukan peluang untuk satu selang tertentu."
+    },
+    {
+     "aspek": "7 Inferensi",
+     "q": "Uji H0: mu = 100 melawan H1: mu > 100 pada alfa = 0,05 (z kritis 1,645), sigma = 15, n = 36. Jika rata-rata populasi sebenarnya 106, daya uji (1 - beta) adalah sekitar...",
+     "opts": [
+      "0,225",
+      "0,950",
+      "0,500",
+      "0,975",
+      "0,775"
+     ],
+     "pts": "00005",
+     "exp": "Galat baku = 15/6 = 2,5. Batas penolakan x-bar = 100 + 1,645 x 2,5 = 104,11. Beta = P(x-bar < 104,11 | mu = 106) = Phi(-0,755) = 0,225, jadi daya = 1 - 0,225 = 0,775."
+    },
+    {
+     "aspek": "7 Inferensi",
+     "q": "Skor 8 petugas sebelum dan sesudah pelatihan menghasilkan selisih (sesudah - sebelum): 2, 4, 3, 5, 1, 3, 4, 2. Statistik uji t berpasangan untuk H0: rata-rata selisih = 0 adalah...",
+     "opts": [
+      "t = 6,48 dengan db = 8",
+      "t = 6,48 dengan db = 7",
+      "t = 2,29 dengan db = 7",
+      "t = 3,00 dengan db = 7",
+      "t = 18,33 dengan db = 7"
+     ],
+     "pts": "05000",
+     "exp": "Rata-rata selisih = 3. Simpangan baku selisih = sqrt(12/7) = 1,309. t = 3 / (1,309/sqrt(8)) = 3/0,463 = 6,48 dengan db = n - 1 = 7. Nilai 18,33 muncul jika lupa membagi dengan akar n pada galat baku."
+    },
+    {
+     "aspek": "7 Inferensi",
+     "q": "Sebuah survei mengharapkan responden tersebar merata pada empat wilayah (masing-masing 25%). Dari 100 responden teramati 18, 22, 30, dan 30. Uji kecocokan chi-kuadrat dengan nilai kritis 7,815 (alfa 0,05) menghasilkan...",
+     "opts": [
+      "chi-kuadrat = 4,32 dengan db = 4; H0 ditolak karena sebaran tidak merata",
+      "chi-kuadrat = 108 dengan db = 3; H0 ditolak",
+      "chi-kuadrat = 4,32 dengan db = 3; H0 ditolak karena nilainya positif",
+      "chi-kuadrat = 4,32 dengan db = 3; H0 gagal ditolak sehingga sebaran masih konsisten dengan merata",
+      "chi-kuadrat = 1,08 dengan db = 3; H0 gagal ditolak"
+     ],
+     "pts": "00050",
+     "exp": "Ekspektasi tiap wilayah 25. Chi-kuadrat = (49 + 9 + 25 + 25)/25 = 4,32 dengan db = 4 - 1 = 3. Karena 4,32 < 7,815, H0 gagal ditolak."
+    },
+    {
+     "aspek": "8 Korelasi & Regresi",
+     "q": "Ringkasan regresi dari 20 pengamatan memberikan koefisien kemiringan 0,80 dengan galat baku 0,25. Nilai t(0,025; 18) = 2,101. Selang kepercayaan 95% untuk kemiringan dan kesimpulan uji H0: beta = 0 adalah...",
+     "opts": [
+      "0,31 sampai 1,29; H0 ditolak karena t hitung = 3,20 dan selang memuat 0",
+      "0,27 sampai 1,33; H0 gagal ditolak karena t hitung = 3,20 lebih besar dari 2,101",
+      "-0,25 sampai 1,85; H0 gagal ditolak karena selang memuat 0",
+      "0,27 sampai 1,33; H0 ditolak karena selang tidak memuat 0 (t hitung = 3,20)",
+      "0,55 sampai 1,05; H0 ditolak karena galat baku kurang dari 0,5"
+     ],
+     "pts": "00050",
+     "exp": "t hitung = 0,80/0,25 = 3,20 dengan db = 20 - 2 = 18. Selang = 0,80 +/- 2,101 x 0,25 = 0,27 sampai 1,33. Selang tidak memuat 0 dan |t| > 2,101, sehingga kemiringan signifikan."
+    },
+    {
+     "aspek": "8 Korelasi & Regresi",
+     "q": "Regresi berganda dengan 25 pengamatan dan 3 variabel bebas menghasilkan R kuadrat = 0,64. R kuadrat terkoreksi (adjusted) adalah...",
+     "opts": [
+      "0,640",
+      "0,589",
+      "0,360",
+      "0,610",
+      "0,667"
+     ],
+     "pts": "05000",
+     "exp": "R2 adj = 1 - (1 - R2) x (n - 1)/(n - k - 1) = 1 - 0,36 x 24/21 = 1 - 0,4114 = 0,589. R2 terkoreksi selalu lebih kecil dari R2 bila k >= 1 dan menghukum penambahan variabel yang tidak informatif."
+    },
+    {
+     "aspek": "8 Korelasi & Regresi",
+     "q": "Tiga komoditas: harga dasar (5, 8, 10), kuantitas dasar (10, 5, 4), harga sekarang (6, 8, 13), kuantitas sekarang (8, 6, 3). Indeks harga Fisher (rata-rata geometrik Laspeyres dan Paasche) adalah sekitar...",
+     "opts": [
+      "115,66",
+      "116,92",
+      "114,41",
+      "115,67",
+      "130,00"
+     ],
+     "pts": "50000",
+     "exp": "Laspeyres = 152/130 x 100 = 116,92. Paasche = 135/118 x 100 = 114,41. Fisher = sqrt(116,92 x 114,41) = 115,66. Fisher selalu berada di antara Laspeyres dan Paasche."
+    },
+    {
+     "aspek": "8 Korelasi & Regresi",
+     "q": "Indeks harga suatu komoditas bernilai 100 pada awal periode. Pada tiga periode berturut-turut harga naik 10%, turun 5%, lalu naik 20% terhadap periode sebelumnya. Nilai indeks akhir dan alasan mengapa bukan 125,00 adalah...",
+     "opts": [
+      "125,00; perubahan persentase boleh dijumlahkan",
+      "125,40; karena penurunan 5% harus dihitung terhadap nilai awal 100",
+      "124,70; karena penurunan dihitung dua kali",
+      "126,00; karena kenaikan 20% dihitung terhadap nilai awal 100",
+      "125,40; perubahan relatif antarperiode harus dikalikan (berantai), bukan dijumlahkan"
+     ],
+     "pts": "00005",
+     "exp": "Indeks akhir = 100 x 1,10 x 0,95 x 1,20 = 125,40. Penjumlahan 10 - 5 + 20 = 25% hanya benar bila semua persentase dihitung terhadap nilai awal yang sama. Penurunan 5% berlaku atas 110, dan kenaikan 20% atas 104,5."
+    },
+    {
+     "aspek": "8 Korelasi & Regresi",
+     "q": "Penjualan triwulanan dua tahun: Q1 = 80 dan 88; Q2 = 100 dan 108; Q3 = 120 dan 128; Q4 = 100 dan 108. Dengan rata-rata keseluruhan sebagai pembanding, nilai Q3 tahun kedua setelah penyesuaian musiman (deseasonalized) adalah sekitar...",
+     "opts": [
+      "128,00",
+      "152,62",
+      "107,35",
+      "124,00",
+      "93,16"
+     ],
+     "pts": "00500",
+     "exp": "Rata-rata seluruh data = 832/8 = 104. Rata-rata Q3 = 124 sehingga indeks musiman Q3 = 124/104 = 1,1923. Nilai disesuaikan = 128/1,1923 = 107,35. Mengalikan (bukan membagi) memberi 152,62."
+    },
+    {
+     "aspek": "9 Indikator Strategis",
+     "q": "Penduduk usia kerja 200 juta, angkatan kerja 140 juta, dan penganggur terbuka 7 juta. Kemudian 4 juta orang dari kelompok bukan angkatan kerja mulai mencari kerja tetapi belum bekerja. TPT dan TPAK yang baru adalah...",
+     "opts": [
+      "TPT 5,00% dan TPAK 70%",
+      "TPT 7,64% dan TPAK 72%",
+      "TPT 7,64% dan TPAK 70%",
+      "TPT 5,00% dan TPAK 72%",
+      "TPT 7,86% dan TPAK 72%"
+     ],
+     "pts": "05000",
+     "exp": "Angkatan kerja baru = 144 juta dan penganggur = 11 juta. TPT = 11/144 = 7,64%. TPAK = 144/200 = 72%. Pencari kerja baru menambah pembilang dan penyebut TPT, serta menaikkan TPAK."
+    },
+    {
+     "aspek": "9 Indikator Strategis",
+     "q": "Pangsa pengeluaran lima kuintil rumah tangga dari termiskin ke terkaya adalah 6%, 10%, 15%, 22%, dan 47%. Dengan pendekatan trapesium pada kurva Lorenz, rasio Gini adalah sekitar...",
+     "opts": [
+      "0,312",
+      "0,624",
+      "0,470",
+      "0,200",
+      "0,376"
+     ],
+     "pts": "00005",
+     "exp": "Kumulatif: 0,06; 0,16; 0,31; 0,53; 1,00. Luas di bawah Lorenz = 0,2 x (0,03 + 0,11 + 0,235 + 0,42 + 0,765) = 0,312. Gini = 1 - 2 x 0,312 = 0,376. Angka 0,312 adalah luas, bukan Gini."
+    },
+    {
+     "aspek": "9 Indikator Strategis",
+     "q": "Pengeluaran per kapita 10 orang (ribu rupiah per bulan): 250, 300, 350, 400, 450, 500, 550, 600, 700, 900 dengan garis kemiskinan 500. Indeks Kedalaman Kemiskinan (P1) adalah...",
+     "opts": [
+      "50,0%",
+      "5,5%",
+      "15,0%",
+      "30,0%",
+      "7,5%"
+     ],
+     "pts": "00500",
+     "exp": "Penduduk miskin (pengeluaran < 500): 250, 300, 350, 400, 450. Kesenjangan relatif: 0,5; 0,4; 0,3; 0,2; 0,1 (jumlah 1,5). P1 = 1,5/10 = 15,0%. P0 = 50% dan P2 = 0,55/10 = 5,5%."
+    },
+    {
+     "aspek": "9 Indikator Strategis",
+     "q": "IHK Desember 2025 = 119,0 dan IHK November 2026 = 123,8. Inflasi tahun kalender (year to date) per November 2026 adalah...",
+     "opts": [
+      "4,03%",
+      "3,88%",
+      "4,80%",
+      "0,40%",
+      "5,20%"
+     ],
+     "pts": "50000",
+     "exp": "Inflasi year to date membandingkan bulan berjalan dengan Desember tahun sebelumnya: (123,8/119,0 - 1) x 100% = 4,03%. Year on year membandingkan dengan November 2025, dan month to month dengan Oktober 2026."
+    },
+    {
+     "aspek": "9 Indikator Strategis",
+     "q": "Indeks harga yang diterima petani (It) = 112 dan indeks harga yang dibayar petani (Ib) = 105. Pada bulan berikutnya It naik 5% dan Ib naik 2%. NTP bulan berikutnya adalah sekitar...",
+     "opts": [
+      "106,67",
+      "103,00",
+      "113,40",
+      "109,80",
+      "107,10"
+     ],
+     "pts": "00050",
+     "exp": "It baru = 112 x 1,05 = 117,6 dan Ib baru = 105 x 1,02 = 107,1. NTP = It/Ib x 100 = 109,80. NTP > 100 berarti harga yang diterima naik lebih cepat dari harga yang dibayar (daya beli petani relatif membaik)."
+    },
+    {
+     "aspek": "10 Diseminasi",
+     "q": "Data mikro disajikan dalam tiga kelompok kuasi-identifier berukuran 4, 3, dan 5 baris. Nilai atribut sensitif (penyakit) pada kelompok 1: A, A, A, A; kelompok 2: A, B, C; kelompok 3: A, B, B, C, C. Penilaian yang paling tepat adalah...",
+     "opts": [
+      "k-anonymity = 3 terpenuhi, tetapi kelompok 1 hanya memiliki satu nilai sensitif sehingga melanggar l-diversity dan nilai sensitifnya terungkap",
+      "k-anonymity = 4 sehingga data aman dari pengungkapan",
+      "k-anonymity = 3 dan seluruh kelompok memenuhi 2-diversity",
+      "k-anonymity = 5 karena kelompok terbesar menentukan nilai k",
+      "k-anonymity = 1 karena terdapat nilai sensitif yang sama di beberapa kelompok"
+     ],
+     "pts": "50000",
+     "exp": "k ditentukan oleh kelompok terkecil (3). Namun kelompok 1 berisi nilai sensitif seragam (A), jadi siapa pun yang diketahui masuk kelompok itu pasti bernilai A (serangan homogenitas). l-diversity menuntut minimal l nilai sensitif berbeda per kelompok."
+    },
+    {
+     "aspek": "10 Diseminasi",
+     "q": "Pada tabel silang 3 x 3 yang total baris dan total kolomnya dipublikasikan, satu sel (frekuensi 2) harus ditekan karena di bawah ambang. Jumlah minimum sel yang harus disembunyikan (termasuk sel primer) agar nilainya tidak dapat dihitung kembali dari total adalah...",
+     "opts": [
+      "1 sel",
+      "2 sel",
+      "3 sel",
+      "4 sel",
+      "9 sel"
+     ],
+     "pts": "00050",
+     "exp": "Menyembunyikan satu sel saja dapat dipulihkan dengan mengurangkan total baris. Dua atau tiga sel tidak cukup karena masih ada satu persamaan yang menentukan nilainya. Perlu sel sekunder membentuk persegi panjang (2 baris x 2 kolom) = 4 sel sehingga hanya selisih berpola yang tak terpecahkan (diverifikasi dengan penelusuran semua kombinasi)."
+    },
+    {
+     "aspek": "10 Diseminasi",
+     "q": "Diagram batang menampilkan capaian dua kantor, 92 dan 96, dengan sumbu vertikal dimulai dari 90 (bukan 0). Tinggi batang kantor kedua tampak berapa kali batang pertama, dan berapa rasio sebenarnya?",
+     "opts": [
+      "Tampak 1,043 kali, sama dengan rasio sebenarnya",
+      "Tampak 3,0 kali, padahal rasio sebenarnya 1,043 kali; sumbu terpotong melebih-lebihkan perbedaan",
+      "Tampak 3,0 kali dan rasio sebenarnya juga 3,0 kali",
+      "Tampak 1,5 kali, padahal rasio sebenarnya 1,043 kali",
+      "Tampak 0,33 kali, padahal rasio sebenarnya 1,043 kali"
+     ],
+     "pts": "05000",
+     "exp": "Tinggi tampak = (96 - 90)/(92 - 90) = 3,0 kali, sedangkan rasio data = 96/92 = 1,043. Diagram batang sebaiknya memakai sumbu mulai dari nol agar panjang batang proporsional dengan nilai."
+    },
+    {
+     "aspek": "10 Diseminasi",
+     "q": "PDB riil triwulan III 2025 = 1.000, triwulan II 2026 = 1.040, triwulan III 2026 = 1.052. Akumulasi triwulan I-III 2025 = 2.900 dan triwulan I-III 2026 = 3.045. Pertumbuhan y-on-y, q-to-q, dan c-to-c triwulan III 2026 berturut-turut adalah...",
+     "opts": [
+      "1,15%; 5,20%; 5,00%",
+      "5,20%; 5,00%; 1,15%",
+      "5,20%; 1,15%; 5,00%",
+      "5,00%; 1,15%; 5,20%",
+      "5,20%; 1,15%; 4,78%"
+     ],
+     "pts": "00500",
+     "exp": "y-on-y = 1.052/1.000 - 1 = 5,20% (triwulan yang sama tahun lalu). q-to-q = 1.052/1.040 - 1 = 1,15% (triwulan sebelumnya). c-to-c = 3.045/2.900 - 1 = 5,00% (akumulasi periode yang sama)."
+    },
+    {
+     "aspek": "10 Diseminasi",
+     "q": "Sebuah publikasi mencantumkan estimasi 50.000 penduduk dengan galat baku 8.000. Koefisien variasi (relative standard error) dan selang kepercayaan 95% (z = 1,96) estimasi tersebut adalah...",
+     "opts": [
+      "16%; 42.000 sampai 58.000",
+      "0,16%; 34.320 sampai 65.680",
+      "16%; 49.840 sampai 50.160",
+      "6,25%; 34.320 sampai 65.680",
+      "16%; 34.320 sampai 65.680"
+     ],
+     "pts": "00005",
+     "exp": "CV = 8.000/50.000 = 16%. Selang = 50.000 +/- 1,96 x 8.000 = 34.320 sampai 65.680. Menuliskan estimasi dengan CV atau selang membantu pengguna menilai presisi sebelum menafsirkan angka."
+    },
+    {
+     "aspek": "11 Dasar Hukum & OTK",
+     "q": "Perhatikan pasangan peraturan dan substansinya: (1) Peraturan BPS 2/2025: organisasi dan tata kerja BPS; (2) Peraturan BPS 3/2026: organisasi dan tata kerja BPS Provinsi dan BPS Kabupaten/Kota, ditetapkan 19 Mei 2026 dan berlaku 22 Mei 2026; (3) Peraturan BPS 4/2025: Rencana Strategis BPS 2025-2029. Pasangan yang benar adalah...",
+     "opts": [
+      "Hanya (1) dan (2)",
+      "Hanya (2) dan (3)",
+      "Hanya (1) dan (3)",
+      "Hanya (3)",
+      "(1), (2), dan (3) semuanya benar"
+     ],
+     "pts": "00005",
+     "exp": "Ketiganya benar: Peraturan BPS 2/2025 mengatur OTK BPS (pusat), Peraturan BPS 3/2026 mengatur OTK BPS Provinsi dan Kabupaten/Kota (ditetapkan 19 Mei 2026, berlaku 22 Mei 2026), dan Peraturan BPS 4/2025 adalah Renstra BPS 2025-2029."
+    },
+    {
+     "aspek": "11 Dasar Hukum & OTK",
+     "q": "Menurut UU Nomor 16 Tahun 1997 tentang Statistik, pengelompokan statistik berdasarkan tujuan pemanfaatan dan penyelenggaranya yang benar adalah...",
+     "opts": [
+      "Sensus penduduk oleh BPS adalah statistik sektoral; statistik produksi pertanian kementerian adalah statistik dasar; survei lembaga swasta adalah statistik khusus",
+      "Sensus penduduk adalah statistik khusus; statistik kementerian adalah statistik dasar; survei lembaga swasta adalah statistik sektoral",
+      "Sensus penduduk oleh BPS adalah statistik dasar; statistik produksi pertanian untuk program kementerian adalah statistik sektoral; survei kepuasan pelanggan oleh sebuah lembaga swasta adalah statistik khusus",
+      "Seluruh statistik yang dikumpulkan pemerintah adalah statistik dasar",
+      "Statistik yang diselenggarakan lembaga swasta termasuk statistik sektoral bila diterbitkan"
+     ],
+     "pts": "00500",
+     "exp": "UU 16/1997 membedakan statistik dasar (diselenggarakan BPS), statistik sektoral (diselenggarakan instansi pemerintah secara mandiri atau bersama BPS sesuai tugasnya), dan statistik khusus (diselenggarakan lembaga, organisasi, perorangan, atau masyarakat)."
+    },
+    {
+     "aspek": "11 Dasar Hukum & OTK",
+     "q": "Pernyataan yang tepat tentang Perpres Nomor 39 Tahun 2019 dan PermenPANRB Nomor 12 Tahun 2022 adalah...",
+     "opts": [
+      "Perpres 39/2019 mengatur Jabatan Fungsional Statistisi, sedangkan PermenPANRB 12/2022 mengatur Satu Data Indonesia",
+      "Perpres 39/2019 mengatur organisasi BPS Provinsi, sedangkan PermenPANRB 12/2022 mengatur Sistem Statistik Nasional",
+      "Keduanya mengatur Data Tunggal Sosial dan Ekonomi Nasional",
+      "Perpres 39/2019 mengatur Satu Data Indonesia dengan BPS sebagai pembina data statistik, sedangkan PermenPANRB 12/2022 mengatur Jabatan Fungsional Statistisi",
+      "Keduanya mengatur Rencana Strategis BPS 2025-2029"
+     ],
+     "pts": "00050",
+     "exp": "Perpres 39/2019 tentang Satu Data Indonesia menempatkan BPS sebagai pembina data statistik. PermenPANRB 12/2022 adalah Jabatan Fungsional Statistisi (ditetapkan 17 Mei 2022). DTSEN diatur Inpres 4/2025 dan Renstra dalam Peraturan BPS 4/2025."
+    },
+    {
+     "aspek": "12 Renstra & Peran",
+     "q": "Dalam Renstra BPS 2025-2029, rangkaian Misi 2, Tujuan 2, dan Sasaran Strategis 2 yang selaras adalah...",
+     "opts": [
+      "Misi: menguatkan kepemimpinan BPS dalam penyelenggaraan Sistem Statistik Nasional; Tujuan: mewujudkan tata kelola BPS yang berkualitas, akuntabel, efektif, dan efisien; Sasaran: terwujudnya kinerja BPS yang bersih, akuntabel, dan profesional",
+      "Misi: menguatkan kepemimpinan BPS dalam penyelenggaraan Sistem Statistik Nasional; Tujuan: mewujudkan penyelenggaraan Sistem Statistik Nasional yang andal, efektif, dan efisien; Sasaran: terwujudnya kualitas penyelenggaraan Sistem Statistik Nasional yang baik dan terpadu",
+      "Misi: menyediakan data statistik berkualitas dan insight; Tujuan: mewujudkan penyelenggaraan Sistem Statistik Nasional yang andal, efektif, dan efisien; Sasaran: terwujudnya peningkatan pemanfaatan data statistik berkualitas dalam perumusan kebijakan",
+      "Misi: menguatkan kapasitas kelembagaan statistik yang efektif dan efisien; Tujuan: mewujudkan penyelenggaraan Sistem Statistik Nasional yang andal, efektif, dan efisien; Sasaran: terwujudnya kualitas penyelenggaraan Sistem Statistik Nasional yang baik dan terpadu",
+      "Misi: menguatkan kepemimpinan BPS dalam penyelenggaraan Sistem Statistik Nasional; Tujuan: mewujudkan perumusan kebijakan berbasis data statistik berkualitas; Sasaran: terwujudnya kinerja BPS yang bersih, akuntabel, dan profesional"
+     ],
+     "pts": "05000",
+     "exp": "Rantai Misi 2 - Tujuan 2 - Sasaran 2 berfokus pada Sistem Statistik Nasional (kepemimpinan BPS, penyelenggaraan yang andal, kualitas yang baik dan terpadu). Pilihan lain mencampur unsur dari rantai 1 (pemanfaatan data) atau rantai 3 (tata kelola BPS)."
+    },
+    {
+     "aspek": "12 Renstra & Peran",
+     "q": "Dalam Renstra BPS 2025-2029 (Peraturan BPS 4/2025), rangkaian Misi 3, Tujuan 3, dan Sasaran Strategis 3 yang selaras adalah...",
+     "opts": [
+      "Misi: menguatkan kapasitas kelembagaan statistik yang efektif dan efisien; Tujuan: mewujudkan tata kelola BPS yang berkualitas, akuntabel, efektif, dan efisien; Sasaran: terwujudnya kinerja BPS yang bersih, akuntabel, dan profesional",
+      "Misi: menyediakan data statistik berkualitas dan insight; Tujuan: mewujudkan tata kelola BPS yang berkualitas, akuntabel, efektif, dan efisien; Sasaran: terwujudnya kinerja BPS yang bersih, akuntabel, dan profesional",
+      "Misi: menguatkan kapasitas kelembagaan statistik yang efektif dan efisien; Tujuan: mewujudkan perumusan kebijakan dan pengambilan keputusan berbasis data statistik berkualitas; Sasaran: terwujudnya kinerja BPS yang bersih, akuntabel, dan profesional",
+      "Misi: menguatkan kapasitas kelembagaan statistik yang efektif dan efisien; Tujuan: mewujudkan tata kelola BPS yang berkualitas, akuntabel, efektif, dan efisien; Sasaran: terwujudnya peningkatan pemanfaatan data statistik berkualitas dan insight dalam perumusan kebijakan",
+      "Misi: menguatkan kepemimpinan BPS dalam penyelenggaraan Sistem Statistik Nasional; Tujuan: mewujudkan tata kelola BPS yang berkualitas, akuntabel, efektif, dan efisien; Sasaran: terwujudnya kualitas penyelenggaraan Sistem Statistik Nasional yang baik dan terpadu"
+     ],
+     "pts": "50000",
+     "exp": "Rantai 3 membahas kelembagaan dan tata kelola internal BPS: Misi 3 (kapasitas kelembagaan statistik), Tujuan 3 (tata kelola yang berkualitas, akuntabel, efektif, efisien), dan Sasaran 3 (kinerja yang bersih, akuntabel, profesional). Pilihan lain mencampur rantai 1 atau 2."
+    }
+   ]
+  }
+ ]
+}

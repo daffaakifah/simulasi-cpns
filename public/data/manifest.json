@@ -1,0 +1,83 @@
+{
+  "packages": [
+    {
+      "id": "skd-2",
+      "title": "SKD Paket 2",
+      "description": "TKP, TWK, TIU tingkat sulit dengan TIU kisi-kisi 2026.",
+      "tags": [
+        "SKD"
+      ],
+      "file": "data/skd-2.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35
+      },
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "skb-1",
+      "title": "SKB Statistisi Paket 1",
+      "description": "55 soal untuk 12 topik kisi-kisi SKB.",
+      "tags": [
+        "SKB"
+      ],
+      "file": "data/skb-1.json",
+      "counts": {
+        "skb": 55
+      },
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "skd-3-skb-3",
+      "title": "SKD Paket 3 + SKB Paket 3",
+      "description": "Paket tersulit: soal panjang dan kritis, SKB banyak hitungan.",
+      "tags": [
+        "SKD",
+        "SKB"
+      ],
+      "file": "data/skd-3-skb-3.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35,
+        "skb": 55
+      },
+      "updated": "2026-12-09"
+    },
+    {
+      "id": "skd-1",
+      "title": "SKD Paket 1 + SKB 80",
+      "description": "TKP 45, TWK 30, TIU 35 dan SKB Statistisi 80 soal.",
+      "tags": [
+        "SKD",
+        "SKB"
+      ],
+      "file": "data/skd-1.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35,
+        "skb": 80
+      },
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "skd-4-skb-4",
+      "title": "SKD Paket 4 + SKB Paket 4",
+      "description": "Isu terkini (wapres, MBG, KDMP), TIU dan SKB HOTS.",
+      "tags": [
+        "SKD",
+        "SKB"
+      ],
+      "file": "data/skd-4-skb-4.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35,
+        "skb": 55
+      },
+      "updated": "2026-12-10"
+    }
+  ]
+}
