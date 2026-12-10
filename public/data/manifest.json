@@ -3,7 +3,7 @@
     {
       "id": "skd-2",
       "title": "SKD Paket 2",
-      "description": "TKP, TWK, TIU tingkat sulit dengan TIU kisi-kisi 2026.",
+      "description": "TKP, TWK, TIU, SKB Statistisi Paket 2",
       "tags": [
         "SKD"
       ],
@@ -17,7 +17,7 @@
     },
     {
       "id": "skb-1",
-      "title": "SKB Statistisi Paket 1",
+      "title": "SKB Statistisi Paket 2",
       "description": "55 soal untuk 12 topik kisi-kisi SKB.",
       "tags": [
         "SKB"
@@ -31,7 +31,7 @@
     {
       "id": "skd-3-skb-3",
       "title": "SKD Paket 3 + SKB Paket 3",
-      "description": "Paket tersulit: soal panjang dan kritis, SKB banyak hitungan.",
+      "description": "TKP, TWK, TIU, SKB Statistisi Paket 3",
       "tags": [
         "SKD",
         "SKB"
@@ -47,7 +47,7 @@
     },
     {
       "id": "skd-1",
-      "title": "SKD Paket 1 + SKB 80",
+      "title": "SKD Paket 1 + SKB Paket 1",
       "description": "TKP 45, TWK 30, TIU 35 dan SKB Statistisi 80 soal.",
       "tags": [
         "SKD",
