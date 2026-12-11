@@ -96,6 +96,36 @@
         "skb": 80
       },
       "updated": "2026-12-11"
+    },
+    {
+      "id": "skd-6",
+      "title": "Simulasi SKD 6 (HOTS)",
+      "description": "",
+      "tags": [
+        "SKD",
+        "HOTS"
+      ],
+      "file": "data/skd-6.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35
+      },
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "skb-6",
+      "title": "Simulasi SKB 6 (Statistisi)",
+      "description": "",
+      "tags": [
+        "SKB",
+        "HOTS"
+      ],
+      "file": "data/skb-6.json",
+      "counts": {
+        "skb": 50
+      },
+      "updated": "2026-12-11"
     }
   ]
 }
