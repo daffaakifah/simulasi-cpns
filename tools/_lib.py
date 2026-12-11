@@ -29,6 +29,10 @@ ORDER = ["tkp", "twk", "tiu", "skb"]
 def section(sid, items, label=None, budget=None, pass_=-1, target=None, max_=None, tip=None):
     """Bangun satu bagian dengan nilai bawaan dari PRESETS bila tersedia."""
     p = PRESETS.get(sid)
+    if sid == "skb":  # SKB: skor maksimal, target 80%, dan waktu mengikuti jumlah soal
+        max_ = max_ if max_ is not None else 5 * len(items)
+        target = target if target is not None else int(0.8 * max_)
+        budget = budget if budget is not None else 75 * len(items)
     sec = {
         "id": sid,
         "label": label or (p[0] if p else sid.upper()),

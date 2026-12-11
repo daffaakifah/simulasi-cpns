@@ -78,6 +78,24 @@
         "skb": 55
       },
       "updated": "2026-12-10"
+    },
+    {
+      "id": "skd-5-skb-5",
+      "title": "Simulasi SKD 5 + SKB 5",
+      "description": "",
+      "tags": [
+        "SKD",
+        "SKB",
+        "HOTS"
+      ],
+      "file": "data/skd-5-skb-5.json",
+      "counts": {
+        "tkp": 45,
+        "twk": 30,
+        "tiu": 35,
+        "skb": 80
+      },
+      "updated": "2026-12-11"
     }
   ]
 }
